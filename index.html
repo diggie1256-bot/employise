@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Employise | အလုပ်လျှောက်ရာမှာ ကူညီပေးမယ်</title>
-<meta name="description" content="CV fixing, job matching and application help for Burmese job seekers.">
+<meta name="description" content="We apply for jobs for you, after your OK. For Burmese job seekers.">
 <link rel="canonical" href="https://diggie1256-bot.github.io/employise/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Employise">
 <meta property="og:url" content="https://diggie1256-bot.github.io/employise/">
 <meta property="og:title" content="Employise | အလုပ်လျှောက်ရာမှာ ကူညီပေးမယ်">
-<meta property="og:description" content="CV ပြင်ပေးမယ်။ ကိုက်ညီတဲ့ အလုပ်တွေ ရှာပေးမယ်။ လျှောက်လွှာ ပြင်ဆင်ပေးမယ်။">
+<meta property="og:description" content="သင့်အတွက် အလုပ် လျှောက်ပေးမယ်။ သင် OK ပြောမှ လျှောက်ပါမယ်။">
 <meta property="og:image" content="https://diggie1256-bot.github.io/employise/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Employise: we fix your CV, find jobs that fit, and prepare each application.">
+<meta property="og:image:alt" content="Employise: we apply for jobs for you.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0a'/%3E%3Cpath d='M8 8h12v4h-8v2h7v4h-7v2h8v4H8z' fill='%23fff'/%3E%3Ccircle cx='25' cy='22' r='2.4' fill='%23c6ff00'/%3E%3C/svg%3E">
@@ -79,19 +79,14 @@ h1 em{font-style:normal;color:var(--lime)}
 .btn:hover{background:#dcff66}
 .btn.dark{background:#0a0a0a;color:#fff}.btn.dark:hover{background:#2a2d22}
 .btn.line{background:none;color:var(--text);border:1px solid #59604a;margin-left:10px}.btn.line:hover{background:#1a1d14}
-.note{margin-top:14px;color:var(--soft);font-size:.92rem}
+.note{margin-top:16px;color:var(--soft);font-size:.85rem;max-width:52ch}
 
 .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
 .tag{font-size:.82rem;color:var(--soft)}
-.three h2{font-size:1.25rem}
-.only{list-style:none;padding:0;margin-top:14px;counter-reset:o}
-.only li{counter-increment:o;position:relative;padding:14px 0 14px 54px;border-top:1px solid var(--line)}
-.only li:before{content:counter(o);position:absolute;left:0;top:18px;width:36px;height:36px;border-radius:50%;background:var(--lime);color:#0a0a0a;font-weight:800;line-height:36px;text-align:center}
-.only small{display:block;font-size:.95rem;color:var(--soft)}
-.help{list-style:none;padding:0;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
-.help li{padding:18px 0;border-top:1px solid var(--line)}
-.help h3{font-size:1.15rem;line-height:1.6}
-.help p{color:var(--soft)}
+.only{list-style:none;padding:0;counter-reset:o}
+.only li{counter-increment:o;display:flex;align-items:center;gap:20px;padding:20px 0;border-top:1px solid var(--line);font-weight:800;font-size:clamp(1.25rem,2.6vw,1.7rem);line-height:1.5}
+.only li:first-child{border-top:0}
+.only li:before{content:counter(o);flex:none;width:48px;height:48px;border-radius:50%;background:var(--lime);color:#0a0a0a;line-height:48px;text-align:center;font-size:1.3rem}
 .copy{margin-top:24px;max-width:480px}
 .copy pre{font:inherit;white-space:pre-wrap;margin:6px 0 14px}
 .copy button{font:700 1rem/1.4 var(--font);color:var(--text);background:none;border:1px solid #59604a;border-radius:12px;min-height:48px;padding:0 20px;cursor:pointer}
@@ -107,8 +102,7 @@ h1 em{font-style:normal;color:var(--lime)}
 .how.paused .steps li.on:after{animation:none}
 .stepbtn{font:inherit;color:inherit;background:none;border:0;padding:0;min-height:44px;text-align:left;cursor:pointer}
 .stepbtn:hover{color:var(--lime)}
-.steps h3{font-size:1.12rem;line-height:1.6}
-.steps p{grid-column:2;color:var(--soft)}
+.steps h3{font-size:1.3rem;line-height:1.6}
 
 .demo{position:sticky;top:76px}
 .stage{position:relative;width:316px;height:620px;margin-inline:auto;background:#000;border:9px solid #23261d;border-radius:46px;box-shadow:0 0 0 2px #454a3a,0 30px 70px rgba(0,0,0,.6);overflow:hidden}
@@ -202,12 +196,9 @@ html[lang=my] .scene{line-height:1.75}
 .amount{font-size:clamp(2.6rem,8vw,4.6rem);font-weight:800;line-height:1.05;letter-spacing:-.04em;margin-top:12px;font-variant-numeric:tabular-nums}
 .per{font-weight:700;font-size:1.1rem}
 .price ul{list-style:none;padding:0}
-.price li{padding:12px 0;border-top:1px solid rgba(10,10,10,.25);font-weight:500}
+.price li{padding:10px 0;font-size:.95rem;border-top:1px solid rgba(10,10,10,.25);font-weight:500}
 .price li:first-child{border-top:0}
 
-.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.plain{list-style:none;padding:0;margin-top:20px}
-.plain li{padding:13px 0;border-top:1px solid var(--line)}
 
 .owner{display:flex;gap:28px;align-items:center}
 .owner img{width:132px;height:132px;object-fit:cover;border-radius:18px}
@@ -228,9 +219,7 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
   nav{order:3;width:100%;margin:2px 0 0;justify-content:space-between;gap:0}
   nav a{padding:0 4px;font-size:.88rem}
   .hero{padding:44px 0 60px}
-  .hero .wrap,.price .wrap,.two{grid-template-columns:minmax(0,1fr);gap:36px}
-  .help{grid-template-columns:1fr;margin-top:18px}
-  .help li{padding:14px 0}
+  .hero .wrap,.price .wrap{grid-template-columns:minmax(0,1fr);gap:36px}
   .how{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:24px}
   .demo{position:static;order:-1;scroll-margin-top:-8px}
   .demobar{max-width:316px;margin-inline:auto}
@@ -259,56 +248,30 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
 <section class="hero"><div class="wrap">
   <div>
     <h1>
-      <span class="my">ခက်တာတွေ <span style="white-space:nowrap">ကျွန်တော်တို့</span> လုပ်မယ်။ <em>သင်က submit နှိပ်ရုံပါပဲ။</em></span>
-      <span class="en">We do the hard part. <em>You just press submit.</em></span>
+      <span class="my">သင့်အတွက် အလုပ် လျှောက်ပေးမယ်။ <em>သင်က interview ကို စောင့်ရုံပါပဲ။</em></span>
+      <span class="en">We apply for jobs for you. <em>You just wait for the interview.</em></span>
     </h1>
-    <p class="lead">
-      <span class="my">CV ပြင်ပေးမယ်။ ကိုက်ညီတဲ့ အလုပ်တွေ ရှာပေးမယ်။ လျှောက်လွှာ ပြင်ဆင်ပေးမယ်။ သင့်အတွက် အချိန်ရော အလုပ်ရော သက်သာမယ်။</span>
-      <span class="en">We fix your CV, find jobs that fit you, and prepare each application. Less time and less work for you.</span>
-    </p>
-    <a class="btn" data-msg href="https://m.me/employise"><span class="my">Video call အခမဲ့ တောင်းဆိုရန်</span><span class="en">Ask for a free video call</span></a><a class="btn line" href="#price"><span class="my">ဈေးနှုန်း ကြည့်ရန်</span><span class="en">See the price</span></a>
-    <p class="note"><span class="my">စင်ကာပူ၊ ဂျပန်နဲ့ အခြားနိုင်ငံများ</span><span class="en">Singapore, Japan and other countries</span></p>
+    <a class="btn" data-msg href="https://m.me/employise"><span class="my">Messenger မှာ စာပို့ရန်</span><span class="en">Message us</span></a>
+    <p class="note"><span class="my">သင် “OK” ပြောမှ လျှောက်ပါမယ်။ သင့် login လိုတဲ့ website မှာတော့ submit ကို သင်နှိပ်ရပါမယ်။ Interview ခေါ်မခေါ် အလုပ်ရှင်က ဆုံးဖြတ်ပါတယ်။</span><span class="en">We apply only after you say OK. On sites that need your login, you press submit. Employers decide who gets an interview.</span></p>
   </div>
 
-  <div class="card three">
-    <h2><span class="my">သင်လုပ်ရမှာ ၃ ခုပဲ</span><span class="en">You only do 3 things</span></h2>
-    <ol class="only">
-      <li><b><span class="my">စာပို့ပါ</span><span class="en">Message us</span></b><small><span class="my">Facebook Messenger မှာ</span><span class="en">On Facebook Messenger</span></small></li>
-      <li><b><span class="my">CV စစ်ပါ</span><span class="en">Check your CV</span></b><small><span class="my">အားလုံး မှန်ရဲ့လား</span><span class="en">Is everything true?</span></small></li>
-      <li><b><span class="my">Submit နှိပ်ပါ</span><span class="en">Press submit</span></b><small><span class="my">အဖြေတွေ ပြင်ပေးထားပြီးသား</span><span class="en">Your answers are already prepared</span></small></li>
-    </ol>
-    <p class="note"><span class="my">App သွင်းစရာ မလိုပါ။</span><span class="en">No app to install.</span></p>
-  </div>
+  <ol class="only">
+    <li><span class="my">CV ပို့ပါ</span><span class="en">Send your CV</span></li>
+    <li><span class="my">လျှောက်ပေးမယ်</span><span class="en">We apply</span></li>
+    <li><span class="my">Interview စောင့်ပါ</span><span class="en">Wait for the interview</span></li>
+  </ol>
 </div></section>
 
-<section id="help"><div class="wrap">
-  <h2><span class="my">သင့်ကို ဘယ်လို ကူညီမလဲ</span><span class="en">How we help you</span></h2>
-  <ul class="help">
-    <li><h3><span class="my">အချိန် သက်သာမယ်</span><span class="en">Save your time</span></h3><p><span class="my">အလုပ် website တွေ ညတိုင်း ရှာစရာ မလိုတော့ပါ။ ကျွန်တော်တို့ ရှာပေးမယ်။</span><span class="en">No more searching job sites every night. We search for you.</span></p></li>
-    <li><h3><span class="my">စာရေးစရာ မလိုပါ</span><span class="en">No writing from zero</span></h3><p><span class="my">Cover letter နဲ့ အဖြေတွေ အဆင်သင့် ရမယ်။ စစ်ပြီး copy ကူးရုံပါပဲ။</span><span class="en">Your cover letter and answers are ready. Just check and copy.</span></p></li>
-    <li><h3><span class="my">သင့် CV ပိုကောင်းလာမယ်</span><span class="en">Get a stronger CV</span></h3><p><span class="my">သင့်အတွေ့အကြုံ အမှန်ကို ပိုရှင်းအောင် ပြပေးမယ်။</span><span class="en">Your real experience, shown clearly.</span></p></li>
-    <li><h3><span class="my">ကိုက်ညီတဲ့ အလုပ်တွေ ရမယ်</span><span class="en">Get jobs that fit you</span></h3><p><span class="my">အလုပ်လုပ်ရက်တိုင်း ၅ ခုခန့်၊ ဘာကြောင့် ကိုက်ညီလဲဆိုတာနဲ့အတူ။</span><span class="en">About 5 each working day, with the reason each one fits.</span></p></li>
-    <li><h3><span class="my">အခြေအနေကို အမြဲသိရမယ်</span><span class="en">Always know where you stand</span></h3><p><span class="my">ဘာတွေ ပို့ပြီးပြီ၊ ဘယ်သူ ပြန်စာပို့လဲ အပတ်တိုင်း ပြောပြမယ်။</span><span class="en">Every week we tell you what was sent and who replied.</span></p></li>
-    <li><h3><span class="my">Interview ကို ပြင်ဆင်ပြီးသား ဝင်မယ်</span><span class="en">Walk into interviews prepared</span></h3><p><span class="my">မေးလေ့ရှိတဲ့ မေးခွန်းတွေ အတူ လေ့ကျင့်မယ်။</span><span class="en">We practise the common questions together.</span></p></li>
-  </ul>
-</div></section>
-
-<section id="steps" style="padding-top:0"><div class="wrap">
-  <h2><span class="my">အဆင့်ဆင့် ဘယ်လို လုပ်မလဲ</span><span class="en">How it works</span></h2>
+<section id="steps"><div class="wrap">
+  <h2><span class="my">ဒီလို လုပ်ပါတယ်</span><span class="en">How it works</span></h2>
   <div class="how" id="how">
   <ol class="steps">
-    <li class=on><h3><button type="button" class="stepbtn"><span class="my">“JOB” လို့ စာပို့ပါ</span><span class="en">Message us “JOB”</span></button></h3>
-      <p><span class="my">လုပ်ချင်တဲ့ အလုပ်၊ နိုင်ငံနဲ့ အတွေ့အကြုံကို ပြောပြပါ။</span><span class="en">Tell us the job, the country and your experience.</span></p></li>
-    <li><h3><button type="button" class="stepbtn"><span class="my">Video call ပြောမယ်</span><span class="en">We talk on video</span></button></h3>
-      <p><span class="my">CV ကို အတူကြည့်မယ်။ အခွင့်အလမ်း နည်းရင် ပွင့်ပွင့်လင်းလင်း ပြောပြမယ်။</span><span class="en">We go through your CV together. If your chances are low, we tell you.</span></p></li>
-    <li><h3><button type="button" class="stepbtn"><span class="my">စာချုပ်ဖတ်ပြီး CV အသစ် ရမယ်</span><span class="en">Agree, then get your new CV</span></button></h3>
-      <p><span class="my">သဘောတူမှ စပါမယ်။ မရှိတဲ့ အတွေ့အကြုံကို ဘယ်တော့မှ မထည့်ပါ။</span><span class="en">We start only if you agree. We never invent experience.</span></p></li>
-    <li><h3><button type="button" class="stepbtn"><span class="my">ကိုက်ညီတဲ့ အလုပ်တွေ ရမယ်</span><span class="en">Get jobs that fit you</span></button></h3>
-      <p><span class="my">အလုပ်လုပ်ရက်တိုင်း ၅ ခုခန့်၊ ဘာကြောင့် ကိုက်ညီလဲဆိုတာနဲ့အတူ။</span><span class="en">About 5 each working day, with the reason each one fits.</span></p></li>
-    <li><h3><button type="button" class="stepbtn"><span class="my">သင်က စစ်ပြီး ပို့မယ်</span><span class="en">You check and submit</span></button></h3>
-      <p><span class="my">အဖြေတွေ အဆင်သင့် ပြင်ပေးထားမယ်။ သင့် password ကို ဘယ်တော့မှ မတောင်းပါ။</span><span class="en">Your answers are ready to paste. We never ask for your passwords.</span></p></li>
-    <li><h3><button type="button" class="stepbtn"><span class="my">ပြန်စာတွေ သင့် email ထဲ ရောက်မယ်</span><span class="en">Replies come to your email</span></button></h3>
-      <p><span class="my">အပတ်တိုင်း report ပို့မယ်။ Interview ရရင် ပြင်ဆင်ဖို့ ကူညီမယ်။</span><span class="en">You get a weekly report. If you get an interview, we help you prepare.</span></p></li>
+    <li class=on><h3><button type="button" class="stepbtn"><span class="my">“JOB” လို့ စာပို့ပါ</span><span class="en">Message us “JOB”</span></button></h3></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">Video call ပြောမယ်</span><span class="en">Video call</span></button></h3></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">CV အသစ် ရမယ်</span><span class="en">Get your new CV</span></button></h3></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">အလုပ်တွေကို “OK” ပြောပါ</span><span class="en">Say OK to the jobs</span></button></h3></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">လျှောက်ပေးမယ်</span><span class="en">We apply for you</span></button></h3></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">Interview ခေါ်စာ စောင့်ပါ</span><span class="en">Wait for the interview email</span></button></h3></li>
   </ol>
   <div class="demo"><div class="stage" role="group" aria-label="Example phone screens">
 <div class="scene on"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in r" style="--d:1.7s">JOB</div><div class="m in " style="--d:2.9s"><span class="my">မင်္ဂလာပါ။ ဘယ်အလုပ်၊ ဘယ်နိုင်ငံကို သွားချင်လဲ။ အတွေ့အကြုံ ဘယ်လောက်ရှိလဲ။</span><span class="en">Hello! Which job, which country, and how much experience do you have?</span></div><div class="m in r" style="--d:4.7s"><span class="my">စာရင်းကိုင်ပါ။ စင်ကာပူ။ ၃ နှစ် ရှိပါတယ်။</span><span class="en">Accounts. Singapore. 3 years.</span></div><div class="m in " style="--d:6.1s"><span class="my">ဒီည ၈ နာရီ video call ပြောလို့ ရမလား။ CV ကို အတူကြည့်မယ်။</span><span class="en">Can we video call tonight at 8? We’ll look at your CV together.</span></div><button type="button" class="quick hot in" data-next style="--d:7s;--t:7.9s"><span class="my">ရပါတယ်</span><span class="en">Yes, 8 is fine</span></button></div><div class="comp"><span>+</span><div>Aa<u>JOB</u></div><span>➤</span></div></div>
@@ -317,15 +280,15 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
 <div class="sub in" style="--d:2.6s"><span class="my">“ဒီစာကြောင်းက မရှင်းဘူး။ နေ့စဉ် ဘာလုပ်ခဲ့ရလဲ။”</span><span class="en">“This line is too vague. What did you do each day?”</span></div>
 <div class="ctl"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15a3.500 3.500 0 003.500-3.500v-6a3.500 3.500 0 00-7 0v6A3.500 3.500 0 0012 15zm6-3.500a6 6 0 01-12 0H4a8 8 0 007 7.900V23h2v-3.600a8 8 0 007-7.900z"/></svg></span><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h12a2 2 0 012 2v8a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2zm15 4l5-3v10l-5-3z"/></svg></span><button type="button" class="hot" data-next aria-label="End call" style="--t:7.6s"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9c-4 0-8 1-10 3.500-.8 1-.6 2.500 0 3.500.5.800 1.500 1 2.300.600l2.700-1.300c.6-.3 1-.900 1-1.600v-1.300a13 13 0 018 0v1.300c0 .7.400 1.300 1 1.600l2.700 1.300c.8.400 1.800.200 2.300-.600.6-1 .8-2.500 0-3.500C20 10 16 9 12 9z"/></svg></button></div></div>
 <div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><div class="file"><svg aria-hidden="true" viewBox="0 0 26 32"><path fill="#d93a2b" d="M3 0h14l9 9v20a3 3 0 01-3 3H3a3 3 0 01-3-3V3a3 3 0 013-3z"/><path fill="#fff" opacity=".5" d="M17 0l9 9h-9z"/><text x="4" y="24" font-size="8.500" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></svg><span>Agreement.pdf<small><span class="my">အရင်ဖတ်ပါ</span><span class="en">Please read first</span></small></span></div></div><div class="m in " style="--d:1.2s"><span class="my">သဘောတူမှပဲ ဆက်လုပ်ပါမယ်။</span><span class="en">We only start if you agree.</span></div><div class="m in r" style="--d:2.6s"><span class="my">ဖတ်ပြီးပါပြီ။ သဘောတူပါတယ်။</span><span class="en">I’ve read it. I agree.</span></div><div class="m in " style="--d:4s"><div class="file"><svg aria-hidden="true" viewBox="0 0 26 32"><path fill="#d93a2b" d="M3 0h14l9 9v20a3 3 0 01-3 3H3a3 3 0 01-3-3V3a3 3 0 013-3z"/><path fill="#fff" opacity=".5" d="M17 0l9 9h-9z"/><text x="4" y="24" font-size="8.500" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></svg><span>CV_SuSu_new.pdf<small><span class="my">CV အသစ်</span><span class="en">Your new CV</span></small></span></div></div><div class="m in " style="--d:5.1s"><span class="oldl"><span class="my">စာရင်းကိုင် လုပ်ဖူးတယ်</span><span class="en">Did accounts</span></span><br><span class="newl"><span class="my">လစဉ်စာရင်းပိတ် အတွေ့အကြုံ ၃ နှစ်</span><span class="en">3 years closing monthly accounts</span></span></div><div class="m in " style="--d:6.2s"><span class="my">အားလုံး မှန်ရဲ့လား။</span><span class="en">Is everything true?</span></div><button type="button" class="quick hot in" data-next style="--d:7s;--t:7.9s"><span class="my">မှန်ပါတယ်</span><span class="en">Yes, it’s correct</span></button></div><div class="comp"><span>+</span><div>Aa</div><span>➤</span></div></div>
-<div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><span class="my">မင်္ဂလာပါ။ ဒီနေ့အတွက် အလုပ်တွေပါ။</span><span class="en">Good morning. Here are today’s jobs.</span></div><div class="jc in" style="--d:1.4s"><h4>Accounts Assistant</h4><small>Example Trading · Singapore · S$2,900</small><p><b>✓</b> <span class="my">အတွေ့အကြုံ ၃ နှစ် ကိုက်ညီတယ်</span><span class="en">Your 3 years match</span></p><p><b class="w">!</b> <span class="my">Xero လိုတယ်၊ သင့် CV မှာ မပါဘူး</span><span class="en">Wants Xero, not in your CV</span></p><button type="button" class="open hot" data-next style="--t:7.4s"><span class="my">အလုပ်ကို ဖွင့်ရန်</span><span class="en">Open job</span></button></div>
-<div class="jc in" style="--d:3s"><h4>Accounts Clerk</h4><small>Sample Foods · Singapore · S$2,600</small><p><b>✓</b> <span class="my">လစဉ်စာရင်းပိတ် လုပ်ဖူးတယ်</span><span class="en">You’ve closed monthly accounts</span></p></div><div class="m in " style="--d:4.6s"><span class="my">CV၊ cover letter နဲ့ အဖြေတွေ အဆင်သင့်ပါ။ Copy ကူးပြီး ထည့်ရုံပါပဲ။</span><span class="en">CV, cover letter and answers are ready. Just copy and paste.</span></div></div><div class="comp"><span>+</span><div>Aa</div><span>➤</span></div></div>
+<div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><span class="my">မင်္ဂလာပါ။ ဒီနေ့အတွက် အလုပ်တွေပါ။</span><span class="en">Good morning. Here are today’s jobs.</span></div><div class="jc in" style="--d:1.4s"><h4>Accounts Assistant</h4><small>Example Trading · Singapore · S$2,900</small><p><b>✓</b> <span class="my">အတွေ့အကြုံ ၃ နှစ် ကိုက်ညီတယ်</span><span class="en">Your 3 years match</span></p><p><b class="w">!</b> <span class="my">Xero လိုတယ်၊ သင့် CV မှာ မပါဘူး</span><span class="en">Wants Xero, not in your CV</span></p><button type="button" class="open hot" data-next style="--t:7.4s"><span class="my">OK၊ လျှောက်ပေးပါ</span><span class="en">OK, apply for me</span></button></div>
+<div class="jc in" style="--d:3s"><h4>Accounts Clerk</h4><small>Sample Foods · Singapore · S$2,600</small><p><b>✓</b> <span class="my">လစဉ်စာရင်းပိတ် လုပ်ဖူးတယ်</span><span class="en">You’ve closed monthly accounts</span></p></div><div class="m in " style="--d:4.6s"><span class="my">CV နဲ့ အဖြေတွေ အဆင်သင့်ပါ။ “OK” ပြောရင် လျှောက်ပေးပါမယ်။</span><span class="en">Your CV and answers are ready. Say OK and we’ll apply.</span></div></div><div class="comp"><span>+</span><div>Aa</div><span>➤</span></div></div>
 <div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="url">careers.example.com</div><div class="form"><h4>Accounts Assistant</h4><small>Example Trading · Singapore</small>
 <label>Full name<div><span style="--d:.6s">Su Su</span></div></label>
 <label>Email<div><span style="--d:1.500s">susu.jobs@example.com</span></div></label>
 <label>Resume<div><span style="--d:2.500s">📎 CV_SuSu_new.pdf</span></div></label>
 <label>Why are you a good fit?<div style="min-height:78px"><span style="--d:3.600s">I have 3 years of experience closing monthly accounts and would like to bring that to your team.</span></div></label>
 <button type="button" class="sbm hot" data-next style="--t:6.2s">Submit application</button></div>
-<div class="sheet"><b>✓</b><strong>Application received</strong><br><span class="my">သင်ကိုယ်တိုင် ပို့ပြီးပါပြီ။</span><span class="en">You sent it yourself.</span></div></div>
+<div class="sheet"><b>✓</b><strong>Application received</strong><br><span class="my">Employise က လျှောက်ပေးပြီးပါပြီ။</span><span class="en">Employise applied for you.</span></div></div>
 <div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="srch">Search in mail</div><button type="button" class="mail un hot" id="openMail" style="--t:4.500s"><span class="av" style="background:#123a6b">T</span><div><strong>Example Trading HR</strong><span class="s">Interview invitation</span><span class="l">Dear Su Su, we would like to</span></div></button><div class="mail"><span class="av">E<b>.</b></span><div><strong>Employise</strong><span class="s"><span class="my">အပတ်စဉ် report</span><span class="en">Your weekly report</span></span><span class="l"><span class="my">ပို့ပြီး ၂၅ · ပြန်စာ ၂</span><span class="en">25 sent · 2 replies</span></span></div></div>
 <div class="mail"><span class="av" style="background:#8a4b2a">S</span><div><strong>Sample Foods</strong><span class="s">Your application</span><span class="l">Sorry, we have chosen another</span></div></div>
 <div class="read" id="mailBody"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top" style="border:0"><i>‹</i></div><div class="body"><h4>Interview invitation</h4><div style="display:flex;gap:10px;align-items:center"><span class="av" style="background:#123a6b">T</span><strong>Example Trading HR</strong></div><p>Dear Su Su,</p><p>Thank you for applying. We would like to invite you to an online interview for the Accounts Assistant role on Tuesday at 10:00 am.</p><p>Please reply to confirm.</p></div>
@@ -343,35 +306,11 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
     <a class="btn dark" data-msg href="https://m.me/employise"><span class="my">Messenger မှာ မေးရန်</span><span class="en">Ask us on Messenger</span></a>
   </div>
   <ul>
-    <li><span class="my">၃ လစာ ဝန်ဆောင်မှု ပါဝင်ပါတယ်။ လစဉ်ကြေး မရှိပါ။</span><span class="en">Covers 3 months of help. No monthly fee.</span></li>
-    <li data-fee hidden><span class="my">၂၅% ကို ပထမလစာ ရပြီးမှ ပေးရပါမယ်။ အလုပ်မရရင် ၂၅% မပေးရပါ။</span><span class="en">The 25% is due only after you receive your first salary. Not hired, no 25%.</span></li>
-    <li data-fee hidden><span class="my">ဥပမာ - လစာ S$3,000 ဆိုရင် ၂၅% က S$750 ပါ။</span><span class="en">Example: on a S$3,000 salary, 25% is S$750.</span></li>
-    <li><span class="my">စာချုပ် အရင်ဖတ်ပါ။ သဘောတူမှ ငွေပေးပါ။</span><span class="en">Read the agreement first. Pay only if you agree.</span></li>
-    <li><span class="my">ငွေပေးတိုင်း ပြေစာ ရပါမယ်။</span><span class="en">You get a receipt for every payment.</span></li>
-    <li><span class="my">၇ ရက်အတွင်း မစရင် ငွေအပြည့် ပြန်အမ်းပါမယ်။</span><span class="en">Full refund if we don't start within 7 days.</span></li>
-    <li><span class="my">စပြီးရင် ၃ သိန်းကို ပြန်မအမ်းပါ။</span><span class="en">Once we have started, the 300,000 is not refunded.</span></li>
+    <li><span class="my">၃ လ ကူညီပေးမယ်</span><span class="en">3 months of help</span></li>
+    <li data-fee hidden><span class="my">၂၅% ကို offer letter ရမှ ပေးပါ</span><span class="en">Pay the 25% only when you get your offer letter</span></li>
+    <li><span class="my">စာချုပ် အရင်ဖတ်ပါ၊ ပြီးမှ ငွေပေးပါ</span><span class="en">Read the agreement first, then pay</span></li>
+    <li><span class="my">၇ ရက်အတွင်း မစရင် ငွေပြန်အမ်းမယ်။ စပြီးရင် ၃ သိန်း ပြန်မအမ်းပါ</span><span class="en">Full refund if we don’t start in 7 days. No refund of the 300,000 after we start</span></li>
   </ul>
-</div></section>
-
-<section><div class="wrap two">
-  <div>
-    <h2><span class="my">ငွေမပေးခင် သိထားပါ</span><span class="en">Know this before you pay</span></h2>
-    <ul class="plain">
-      <li><span class="my">ဘယ်သူ့ကို ခန့်မလဲဆိုတာ အလုပ်ရှင်က ဆုံးဖြတ်တာပါ</span><span class="en">The employer decides who to hire</span></li>
-      <li><span class="my">Submit ကို သင်ကိုယ်တိုင် နှိပ်ရပါမယ်</span><span class="en">You press submit yourself</span></li>
-      <li><span class="my">ဗီဇာနဲ့ ခရီးစဉ် မစီစဉ်ပေးပါ</span><span class="en">We don't arrange visas or travel</span></li>
-      <li><span class="my">မရှိတဲ့ အတွေ့အကြုံကို CV ထဲ မထည့်ပေးပါ</span><span class="en">We won't add experience you don't have</span></li>
-    </ul>
-  </div>
-  <div>
-    <h2><span class="my">အလုပ်လိမ်တွေကို သတိထားပါ</span><span class="en">Spot a job scam</span></h2>
-    <ul class="plain">
-      <li><span class="my">အလုပ်ရမယ်လို့ အာမခံပြီး ငွေတောင်းတယ်</span><span class="en">They guarantee a job, then ask for money</span></li>
-      <li><span class="my">Passport မူရင်းကို သိမ်းထားချင်တယ်</span><span class="en">They want to keep your original passport</span></li>
-      <li><span class="my">ကုမ္ပဏီနာမည်နဲ့ စာချုပ် မပြဘူး</span><span class="en">They won't show a company name or contract</span></li>
-      <li><span class="my">ဒီနေ့ပဲ ငွေလွှဲဖို့ အတင်းပြောတယ်</span><span class="en">They push you to pay today</span></li>
-    </ul>
-  </div>
 </div></section>
 
 <section id="owner" hidden style="padding-top:0"><div class="wrap"><div class="card owner">
@@ -382,11 +321,13 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
   </div>
 </div></div></section>
 
-<section id="faq" style="padding-top:0"><div class="wrap">
+<section id="faq"><div class="wrap">
   <h2><span class="my">မေးလေ့ရှိတဲ့ မေးခွန်းများ</span><span class="en">Common questions</span></h2>
   <div class="faq">
+    <details><summary><span class="my">ဘာတွေ လုပ်ပေးသလဲ။</span><span class="en">What do you do for me?</span></summary>
+      <p><span class="my">CV ပြင်ပေးမယ်။ အလုပ်လုပ်ရက်တိုင်း ကိုက်ညီတဲ့ အလုပ် ၅ ခုခန့် ရှာပေးမယ်။ သင် OK ပြောရင် login မလိုတဲ့ အလုပ်ရှင် website တွေမှာ လျှောက်ပေးမယ်။ JobStreet၊ LinkedIn လို login လိုတဲ့ နေရာမှာ ပြင်ဆင်ပေးပြီး submit ကို သင်နှိပ်ပါ။ အပတ်တိုင်း report ပို့ပြီး interview ပြင်ဆင်ပေးမယ်။ ဗီဇာနဲ့ ခရီးစဉ် မစီစဉ်ပေးပါ။</span><span class="en">We fix your CV and find about 5 matching jobs each working day. After your OK, we apply on employer websites that need no login. On JobStreet, LinkedIn and other sites that need your login, we prepare it and you press submit. We send a weekly report and help you prepare for interviews. We don’t arrange visas or travel.</span></p></details>
     <details><summary><span class="my">ဒါ လိမ်တာလား။</span><span class="en">Is this a scam?</span></summary>
-      <p><span class="my">မေးသင့်တဲ့ မေးခွန်းပါ။ Video call မှာ မျက်နှာချင်းဆိုင် စကားပြောပါ၊ စာချုပ်ကို ဖတ်ပါ၊ ချက်ချင်း ငွေမပေးပါနဲ့။</span><span class="en">You're right to ask. Talk to us face to face on video, read the agreement, and don't pay on the spot.</span></p></details>
+      <p><span class="my">မေးသင့်တဲ့ မေးခွန်းပါ။ Video call မှာ မျက်နှာချင်းဆိုင် စကားပြောပါ၊ စာချုပ်ကို ဖတ်ပါ၊ ချက်ချင်း ငွေမပေးပါနဲ့။ အလုပ်ရမယ်လို့ အာမခံပြီး ငွေတောင်းသူ၊ passport မူရင်း သိမ်းထားသူ၊ ဒီနေ့ပဲ ငွေလွှဲခိုင်းသူကို သတိထားပါ။</span><span class="en">You're right to ask. Talk to us face to face on video, read the agreement, and don't pay on the spot. Be careful of anyone who guarantees a job for money, keeps your original passport, or pushes you to pay today.</span></p></details>
     <details><summary><span class="my">ငွေ ဘယ်လို ပေးရမလဲ။</span><span class="en">How do I pay?</span></summary>
       <p><span class="my">စာချုပ်ဖတ်ပြီး သဘောတူမှ KBZPay သို့မဟုတ် ဘဏ်ကနေ လွှဲပါ။ ပြေစာ ရပါမယ်။</span><span class="en">After you read and agree to the agreement, by KBZPay or bank transfer. You get a receipt.</span></p></details>
     <details><summary><span class="my">၃ လအတွင်း အလုပ်မရရင် ဘာဖြစ်မလဲ။</span><span class="en">What if I’m not hired in 3 months?</span></summary>
@@ -401,8 +342,7 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
 </div></section>
 
 <section class="contact" id="contact"><div class="wrap">
-  <h2><span class="my">Facebook မှာ “JOB” လို့ ပို့လိုက်ပါ</span><span class="en">Message “JOB” to Employise on Facebook</span></h2>
-  <p class="lead"><span class="my">လုပ်ချင်တဲ့ အလုပ်၊ နိုင်ငံနဲ့ အတွေ့အကြုံကို ရေးပေးပါ။ Video call အချိန် ချိန်းပေးပါမယ်။</span><span class="en">Tell us the job, the country and your experience. We'll set a time for the video call.</span></p>
+  <h2><span class="my">“JOB” လို့ ပို့လိုက်ပါ</span><span class="en">Message us “JOB”</span></h2>
   <div class="card copy">
     <p class="tag"><span class="my">ဒီစာကို copy ကူးပြီး ဖြည့်ပါ</span><span class="en">Copy this and fill it in</span></p>
     <pre id="firstMsg"><span class="my">JOB
