@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Employise | အလုပ်လျှောက်ရာမှာ ကူညီပေးမယ်</title>
 <meta name="description" content="CV fixing, job matching and application help for Burmese job seekers.">
+<link rel="canonical" href="https://diggie1256-bot.github.io/employise/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Employise">
+<meta property="og:url" content="https://diggie1256-bot.github.io/employise/">
+<meta property="og:title" content="Employise | အလုပ်လျှောက်ရာမှာ ကူညီပေးမယ်">
+<meta property="og:description" content="CV ပြင်ပေးမယ်။ ကိုက်ညီတဲ့ အလုပ်တွေ ရှာပေးမယ်။ လျှောက်လွှာ ပြင်ဆင်ပေးမယ်။">
+<meta property="og:image" content="https://diggie1256-bot.github.io/employise/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Employise: we fix your CV, find jobs that fit, and prepare each application.">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0a0a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0a'/%3E%3Cpath d='M8 8h12v4h-8v2h7v4h-7v2h8v4H8z' fill='%23fff'/%3E%3Ccircle cx='25' cy='22' r='2.4' fill='%23c6ff00'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,6 +45,10 @@ html[lang=my] body{line-height:1.95}
 html[lang=my] .en,html[lang=en] .my{display:none!important}
 a{color:inherit}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:4px;border-radius:8px}
+.price a:focus-visible{outline-color:#0a0a0a}
+.scene button:focus-visible{outline-color:#1259c3;outline-offset:2px}
+.skip{position:absolute;left:12px;top:-80px;z-index:20;background:var(--lime);color:#0a0a0a;padding:10px 16px;border-radius:8px;font-weight:700}
+.skip:focus{top:10px}
 .wrap{width:min(1080px,100% - 40px);margin-inline:auto}
 h1,h2,h3{font-weight:800;text-wrap:balance}
 html[lang=en] h1,html[lang=en] h2{letter-spacing:-.03em}
@@ -50,7 +65,7 @@ nav{display:flex;gap:4px;margin-left:auto;margin-right:20px}
 nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.95rem;color:var(--soft)}
 nav a:hover{color:var(--text)}
 .lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px}
-.lang button{font:700 14px/1 var(--font);min-height:38px;padding:0 14px;border:0;border-radius:99px;background:none;color:var(--soft);cursor:pointer}
+.lang button{font:700 14px/1 var(--font);min-height:44px;padding:0 14px;border:0;border-radius:99px;background:none;color:var(--soft);cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--text);color:#0a0a0a}
 
 .hero{padding:72px 0 84px;position:relative;background:radial-gradient(60% 70% at 50% 100%,#263000 0,transparent 100%)}
@@ -124,15 +139,15 @@ html[lang=my] .scene{line-height:1.75}
 .file svg{width:26px;flex:none}.file small{display:block;font-weight:400;color:#666}
 .scene .quick{align-self:flex-end;border:1.5px solid #1769e0;color:#1769e0;font-weight:700;border-radius:18px;padding:6px 16px;min-height:38px}
 .comp{display:flex;align-items:center;gap:10px;padding:8px 12px 24px;flex:none;color:#1769e0;font-size:20px}
-.comp div{position:relative;flex:1;height:36px;border-radius:18px;background:#eeeff2;color:#777;font:400 14px/36px var(--font);padding-left:14px}
+.comp div{position:relative;flex:1;height:36px;border-radius:18px;background:#eeeff2;color:#626262;font:400 14px/36px var(--font);padding-left:14px}
 .comp u{position:absolute;inset:0;padding-left:14px;border-radius:18px;background:#eeeff2;color:#111;text-decoration:none;opacity:0;animation:typed 1.5s .3s both}
-.oldl{color:#8a8a8a;text-decoration:line-through #c23b22 2px;font-size:12.5px}
+.oldl{color:#686868;text-decoration:line-through #c23b22 2px;font-size:12.5px}
 .newl{font-weight:700;background:#e9ffa3;border-radius:5px;padding:1px 6px;font-size:12.5px}
 /* job cards in chat */
 .jc{border:1px solid #dcdfe4;border-radius:16px;padding:11px 13px;width:90%;background:#fff}
 .jc h4{font-size:14px;line-height:1.4}.jc small{color:#666;display:block}
-.jc p{font-size:12.5px;line-height:1.6}.jc p b{color:#2d8a2d}.jc p b.w{color:#b56a00}
-.scene .open{display:block;width:100%;min-height:38px;margin-top:8px;border-radius:10px;background:#e7f0fd;color:#1769e0;font-weight:700}
+.jc p{font-size:12.5px;line-height:1.6}.jc p b{color:#237523}.jc p b.w{color:#8f5200}
+.scene .open{display:block;width:100%;min-height:38px;margin-top:8px;border-radius:10px;background:#e7f0fd;color:#1259c3;font-weight:700}
 /* video call */
 .call{background:#17191c;color:#fff}
 .call .vid{position:absolute;inset:0;background:linear-gradient(#3d4348,#23272a 60%,#15171a);display:grid;place-items:end center}
@@ -225,11 +240,12 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
   .bottom.show{transform:none;visibility:visible}
   .bottom .btn{margin:0;width:100%}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.sheet,.read:not(.now){display:none}}
 </style>
 </head>
 <body>
 
+<a class="skip" href="#top"><span class="my">အကြောင်းအရာသို့</span><span class="en">Skip to content</span></a>
 <header><div class="wrap">
   <a class="logo" href="#top">EMPLOYISE<b>.</b></a>
   <nav aria-label="Menu"><a href="#steps"><span class="my">အဆင့်များ</span><span class="en">How it works</span></a><a href="#price"><span class="my">ဈေးနှုန်း</span><span class="en">Price</span></a><a href="#faq"><span class="my">မေးခွန်းများ</span><span class="en">Questions</span></a><a href="#contact"><span class="my">ဆက်သွယ်ရန်</span><span class="en">Contact</span></a></nav>
@@ -250,7 +266,7 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
       <span class="my">CV ပြင်ပေးမယ်။ ကိုက်ညီတဲ့ အလုပ်တွေ ရှာပေးမယ်။ လျှောက်လွှာ ပြင်ဆင်ပေးမယ်။ သင်က စစ်ပြီး submit နှိပ်ရုံပါပဲ။</span>
       <span class="en">We fix your CV, find jobs that fit you, and prepare each application. You check it and press submit.</span>
     </p>
-    <a class="btn" data-msg href="#contact"><span class="my">Video call အခမဲ့ တောင်းဆိုရန်</span><span class="en">Ask for a free video call</span></a>
+    <a class="btn" data-msg href="https://m.me/employise"><span class="my">Video call အခမဲ့ တောင်းဆိုရန်</span><span class="en">Ask for a free video call</span></a><a class="btn line" href="#price"><span class="my">ဈေးနှုန်း ကြည့်ရန်</span><span class="en">See the price</span></a>
     <p class="note"><span class="my">စင်ကာပူ၊ ဂျပန်နဲ့ အခြားနိုင်ငံများ</span><span class="en">Singapore, Japan and other countries</span></p>
   </div>
 
@@ -259,7 +275,7 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
     <ol class="only">
       <li><b><span class="my">စာပို့ပါ</span><span class="en">Message us</span></b><small><span class="my">Facebook Messenger မှာ</span><span class="en">On Facebook Messenger</span></small></li>
       <li><b><span class="my">CV စစ်ပါ</span><span class="en">Check your CV</span></b><small><span class="my">အားလုံး မှန်ရဲ့လား</span><span class="en">Is everything true?</span></small></li>
-      <li><b><span class="my">Submit နှိပ်ပါ</span><span class="en">Press submit</span></b><small><span class="my">အလုပ်တစ်ခုကို ၂ မိနစ်ခန့်</span><span class="en">About 2 minutes per job</span></small></li>
+      <li><b><span class="my">Submit နှိပ်ပါ</span><span class="en">Press submit</span></b><small><span class="my">အဖြေတွေ ပြင်ပေးထားပြီးသား</span><span class="en">Your answers are already prepared</span></small></li>
     </ol>
     <p class="note"><span class="my">App သွင်းစရာ မလိုပါ။</span><span class="en">No app to install.</span></p>
   </div>
@@ -295,24 +311,24 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
       <p><span class="my">အပတ်တိုင်း report ပို့မယ်။ Interview ရရင် ပြင်ဆင်ဖို့ ကူညီမယ်။</span><span class="en">You get a weekly report. If you get an interview, we help you prepare.</span></p></li>
   </ol>
   <div class="demo"><div class="stage" role="group" aria-label="Example phone screens">
-<div class="scene on"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in r" style="--d:1.7s">JOB</div><div class="m in " style="--d:2.9s"><span class="my">မင်္ဂလာပါ။ ဘယ်အလုပ်၊ ဘယ်နိုင်ငံကို သွားချင်လဲ။ အတွေ့အကြုံ ဘယ်လောက်ရှိလဲ။</span><span class="en">Hello! Which job, which country, and how much experience do you have?</span></div><div class="m in r" style="--d:4.7s"><span class="my">စာရင်းကိုင်ပါ။ စင်ကာပူ။ ၃ နှစ် ရှိပါတယ်။</span><span class="en">Accounts. Singapore. 3 years.</span></div><div class="m in " style="--d:6.1s"><span class="my">ဒီည ၈ နာရီ video call ပြောလို့ ရမလား။ CV ကို အတူကြည့်မယ်။</span><span class="en">Can we video call tonight at 8? We’ll look at your CV together.</span></div><button type="button" class="quick hot in" data-next style="--d:7s;--t:7.9s"><span class="my">ရပါတယ်</span><span class="en">Yes, 8 is fine</span></button></div><div class="comp"><span>+</span><div>Aa<u>JOB</u></div><span>➤</span></div></div>
-<div class="scene call"><div class="vid" id="callFace"><svg viewBox="0 0 24 40"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9.500 10-9.500S22 18 22 24v16H2z"/></svg></div><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="who"><strong>Employise</strong>12:04</div><div class="self"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9.500 10-9.500S22 18 22 24z"/></svg></div>
+<div class="scene on"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in r" style="--d:1.7s">JOB</div><div class="m in " style="--d:2.9s"><span class="my">မင်္ဂလာပါ။ ဘယ်အလုပ်၊ ဘယ်နိုင်ငံကို သွားချင်လဲ။ အတွေ့အကြုံ ဘယ်လောက်ရှိလဲ။</span><span class="en">Hello! Which job, which country, and how much experience do you have?</span></div><div class="m in r" style="--d:4.7s"><span class="my">စာရင်းကိုင်ပါ။ စင်ကာပူ။ ၃ နှစ် ရှိပါတယ်။</span><span class="en">Accounts. Singapore. 3 years.</span></div><div class="m in " style="--d:6.1s"><span class="my">ဒီည ၈ နာရီ video call ပြောလို့ ရမလား။ CV ကို အတူကြည့်မယ်။</span><span class="en">Can we video call tonight at 8? We’ll look at your CV together.</span></div><button type="button" class="quick hot in" data-next style="--d:7s;--t:7.9s"><span class="my">ရပါတယ်</span><span class="en">Yes, 8 is fine</span></button></div><div class="comp"><span>+</span><div>Aa<u>JOB</u></div><span>➤</span></div></div>
+<div class="scene call"><div class="vid" id="callFace"><svg aria-hidden="true" viewBox="0 0 24 40"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9.500 10-9.500S22 18 22 24v16H2z"/></svg></div><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="who"><strong>Employise</strong>12:04</div><div class="self"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9.500 10-9.500S22 18 22 24z"/></svg></div>
 <div class="share in" style="--d:.8s"><strong>CV · Su Su</strong><div class="ln" style="width:80%"></div><div class="mark"><span class="my">စာရင်းကိုင် လုပ်ဖူးတယ်</span><span class="en">Did accounts</span></div><div class="ln" style="width:65%"></div></div>
 <div class="sub in" style="--d:2.6s"><span class="my">“ဒီစာကြောင်းက မရှင်းဘူး။ နေ့စဉ် ဘာလုပ်ခဲ့ရလဲ။”</span><span class="en">“This line is too vague. What did you do each day?”</span></div>
-<div class="ctl"><span><svg viewBox="0 0 24 24"><path d="M12 15a3.500 3.500 0 003.500-3.500v-6a3.500 3.500 0 00-7 0v6A3.500 3.500 0 0012 15zm6-3.500a6 6 0 01-12 0H4a8 8 0 007 7.900V23h2v-3.600a8 8 0 007-7.900z"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M3 6h12a2 2 0 012 2v8a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2zm15 4l5-3v10l-5-3z"/></svg></span><button type="button" class="hot" data-next aria-label="End call" style="--t:7.6s"><svg viewBox="0 0 24 24"><path d="M12 9c-4 0-8 1-10 3.500-.8 1-.6 2.500 0 3.500.5.800 1.500 1 2.300.600l2.700-1.300c.6-.3 1-.900 1-1.600v-1.300a13 13 0 018 0v1.300c0 .7.400 1.300 1 1.600l2.700 1.300c.8.400 1.800.200 2.300-.600.6-1 .8-2.500 0-3.500C20 10 16 9 12 9z"/></svg></button></div></div>
-<div class="scene"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><div class="file"><svg viewBox="0 0 26 32"><path fill="#d93a2b" d="M3 0h14l9 9v20a3 3 0 01-3 3H3a3 3 0 01-3-3V3a3 3 0 013-3z"/><path fill="#fff" opacity=".5" d="M17 0l9 9h-9z"/><text x="4" y="24" font-size="8.500" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></svg><span>Agreement.pdf<small><span class="my">အရင်ဖတ်ပါ</span><span class="en">Please read first</span></small></span></div></div><div class="m in " style="--d:1.2s"><span class="my">သဘောတူမှပဲ ဆက်လုပ်ပါမယ်။</span><span class="en">We only start if you agree.</span></div><div class="m in r" style="--d:2.6s"><span class="my">ဖတ်ပြီးပါပြီ။ သဘောတူပါတယ်။</span><span class="en">I’ve read it. I agree.</span></div><div class="m in " style="--d:4s"><div class="file"><svg viewBox="0 0 26 32"><path fill="#d93a2b" d="M3 0h14l9 9v20a3 3 0 01-3 3H3a3 3 0 01-3-3V3a3 3 0 013-3z"/><path fill="#fff" opacity=".5" d="M17 0l9 9h-9z"/><text x="4" y="24" font-size="8.500" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></svg><span>CV_SuSu_new.pdf<small><span class="my">CV အသစ်</span><span class="en">Your new CV</span></small></span></div></div><div class="m in " style="--d:5.1s"><span class="oldl"><span class="my">စာရင်းကိုင် လုပ်ဖူးတယ်</span><span class="en">Did accounts</span></span><br><span class="newl"><span class="my">လစဉ်စာရင်းပိတ် အတွေ့အကြုံ ၃ နှစ်</span><span class="en">3 years closing monthly accounts</span></span></div><div class="m in " style="--d:6.2s"><span class="my">အားလုံး မှန်ရဲ့လား။</span><span class="en">Is everything true?</span></div><button type="button" class="quick hot in" data-next style="--d:7s;--t:7.9s"><span class="my">မှန်ပါတယ်</span><span class="en">Yes, it’s correct</span></button></div><div class="comp"><span>+</span><div>Aa</div><span>➤</span></div></div>
-<div class="scene"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><span class="my">မင်္ဂလာပါ။ ဒီနေ့အတွက် အလုပ်တွေပါ။</span><span class="en">Good morning. Here are today’s jobs.</span></div><div class="jc in" style="--d:1.4s"><h4>Accounts Assistant</h4><small>Example Trading · Singapore · S$2,900</small><p><b>✓</b> <span class="my">အတွေ့အကြုံ ၃ နှစ် ကိုက်ညီတယ်</span><span class="en">Your 3 years match</span></p><p><b class="w">!</b> <span class="my">Xero လိုတယ်၊ သင့် CV မှာ မပါဘူး</span><span class="en">Wants Xero, not in your CV</span></p><button type="button" class="open hot" data-next style="--t:7.4s"><span class="my">အလုပ်ကို ဖွင့်ရန်</span><span class="en">Open job</span></button></div>
+<div class="ctl"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15a3.500 3.500 0 003.500-3.500v-6a3.500 3.500 0 00-7 0v6A3.500 3.500 0 0012 15zm6-3.500a6 6 0 01-12 0H4a8 8 0 007 7.900V23h2v-3.600a8 8 0 007-7.900z"/></svg></span><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h12a2 2 0 012 2v8a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2zm15 4l5-3v10l-5-3z"/></svg></span><button type="button" class="hot" data-next aria-label="End call" style="--t:7.6s"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 9c-4 0-8 1-10 3.500-.8 1-.6 2.500 0 3.500.5.800 1.500 1 2.300.600l2.700-1.300c.6-.3 1-.900 1-1.600v-1.300a13 13 0 018 0v1.300c0 .7.400 1.300 1 1.600l2.700 1.300c.8.400 1.800.200 2.300-.600.6-1 .8-2.500 0-3.500C20 10 16 9 12 9z"/></svg></button></div></div>
+<div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><div class="file"><svg aria-hidden="true" viewBox="0 0 26 32"><path fill="#d93a2b" d="M3 0h14l9 9v20a3 3 0 01-3 3H3a3 3 0 01-3-3V3a3 3 0 013-3z"/><path fill="#fff" opacity=".5" d="M17 0l9 9h-9z"/><text x="4" y="24" font-size="8.500" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></svg><span>Agreement.pdf<small><span class="my">အရင်ဖတ်ပါ</span><span class="en">Please read first</span></small></span></div></div><div class="m in " style="--d:1.2s"><span class="my">သဘောတူမှပဲ ဆက်လုပ်ပါမယ်။</span><span class="en">We only start if you agree.</span></div><div class="m in r" style="--d:2.6s"><span class="my">ဖတ်ပြီးပါပြီ။ သဘောတူပါတယ်။</span><span class="en">I’ve read it. I agree.</span></div><div class="m in " style="--d:4s"><div class="file"><svg aria-hidden="true" viewBox="0 0 26 32"><path fill="#d93a2b" d="M3 0h14l9 9v20a3 3 0 01-3 3H3a3 3 0 01-3-3V3a3 3 0 013-3z"/><path fill="#fff" opacity=".5" d="M17 0l9 9h-9z"/><text x="4" y="24" font-size="8.500" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></svg><span>CV_SuSu_new.pdf<small><span class="my">CV အသစ်</span><span class="en">Your new CV</span></small></span></div></div><div class="m in " style="--d:5.1s"><span class="oldl"><span class="my">စာရင်းကိုင် လုပ်ဖူးတယ်</span><span class="en">Did accounts</span></span><br><span class="newl"><span class="my">လစဉ်စာရင်းပိတ် အတွေ့အကြုံ ၃ နှစ်</span><span class="en">3 years closing monthly accounts</span></span></div><div class="m in " style="--d:6.2s"><span class="my">အားလုံး မှန်ရဲ့လား။</span><span class="en">Is everything true?</span></div><button type="button" class="quick hot in" data-next style="--d:7s;--t:7.9s"><span class="my">မှန်ပါတယ်</span><span class="en">Yes, it’s correct</span></button></div><div class="comp"><span>+</span><div>Aa</div><span>➤</span></div></div>
+<div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><span class="my">မင်္ဂလာပါ။ ဒီနေ့အတွက် အလုပ်တွေပါ။</span><span class="en">Good morning. Here are today’s jobs.</span></div><div class="jc in" style="--d:1.4s"><h4>Accounts Assistant</h4><small>Example Trading · Singapore · S$2,900</small><p><b>✓</b> <span class="my">အတွေ့အကြုံ ၃ နှစ် ကိုက်ညီတယ်</span><span class="en">Your 3 years match</span></p><p><b class="w">!</b> <span class="my">Xero လိုတယ်၊ သင့် CV မှာ မပါဘူး</span><span class="en">Wants Xero, not in your CV</span></p><button type="button" class="open hot" data-next style="--t:7.4s"><span class="my">အလုပ်ကို ဖွင့်ရန်</span><span class="en">Open job</span></button></div>
 <div class="jc in" style="--d:3s"><h4>Accounts Clerk</h4><small>Sample Foods · Singapore · S$2,600</small><p><b>✓</b> <span class="my">လစဉ်စာရင်းပိတ် လုပ်ဖူးတယ်</span><span class="en">You’ve closed monthly accounts</span></p></div><div class="m in " style="--d:4.6s"><span class="my">CV၊ cover letter နဲ့ အဖြေတွေ အဆင်သင့်ပါ။ Copy ကူးပြီး ထည့်ရုံပါပဲ။</span><span class="en">CV, cover letter and answers are ready. Just copy and paste.</span></div></div><div class="comp"><span>+</span><div>Aa</div><span>➤</span></div></div>
-<div class="scene"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="url">careers.example.com</div><div class="form"><h4>Accounts Assistant</h4><small>Example Trading · Singapore</small>
+<div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="url">careers.example.com</div><div class="form"><h4>Accounts Assistant</h4><small>Example Trading · Singapore</small>
 <label>Full name<div><span style="--d:.6s">Su Su</span></div></label>
 <label>Email<div><span style="--d:1.500s">susu.jobs@example.com</span></div></label>
 <label>Resume<div><span style="--d:2.500s">📎 CV_SuSu_new.pdf</span></div></label>
 <label>Why are you a good fit?<div style="min-height:78px"><span style="--d:3.600s">I have 3 years of experience closing monthly accounts and would like to bring that to your team.</span></div></label>
 <button type="button" class="sbm hot" data-next style="--t:6.2s">Submit application</button></div>
 <div class="sheet"><b>✓</b><strong>Application received</strong><br><span class="my">သင်ကိုယ်တိုင် ပို့ပြီးပါပြီ။</span><span class="en">You sent it yourself.</span></div></div>
-<div class="scene"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="srch">Search in mail</div><button type="button" class="mail un hot" id="openMail" style="--t:4.500s"><span class="av" style="background:#123a6b">T</span><div><strong>Example Trading HR</strong><span class="s">Interview invitation</span><span class="l">Dear Su Su, we would like to</span></div></button><div class="mail"><span class="av">E<b>.</b></span><div><strong>Employise</strong><span class="s"><span class="my">အပတ်စဉ် report</span><span class="en">Your weekly report</span></span><span class="l"><span class="my">ပို့ပြီး ၂၅ · ပြန်စာ ၂</span><span class="en">25 sent · 2 replies</span></span></div></div>
+<div class="scene"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="srch">Search in mail</div><button type="button" class="mail un hot" id="openMail" style="--t:4.500s"><span class="av" style="background:#123a6b">T</span><div><strong>Example Trading HR</strong><span class="s">Interview invitation</span><span class="l">Dear Su Su, we would like to</span></div></button><div class="mail"><span class="av">E<b>.</b></span><div><strong>Employise</strong><span class="s"><span class="my">အပတ်စဉ် report</span><span class="en">Your weekly report</span></span><span class="l"><span class="my">ပို့ပြီး ၂၅ · ပြန်စာ ၂</span><span class="en">25 sent · 2 replies</span></span></div></div>
 <div class="mail"><span class="av" style="background:#8a4b2a">S</span><div><strong>Sample Foods</strong><span class="s">Your application</span><span class="l">Sorry, we have chosen another</span></div></div>
-<div class="read" id="mailBody"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top" style="border:0"><i>‹</i></div><div class="body"><h4>Interview invitation</h4><div style="display:flex;gap:10px;align-items:center"><span class="av" style="background:#123a6b">T</span><strong>Example Trading HR</strong></div><p>Dear Su Su,</p><p>Thank you for applying. We would like to invite you to an online interview for the Accounts Assistant role on Tuesday at 10:00 am.</p><p>Please reply to confirm.</p></div>
+<div class="read" id="mailBody"><div class="sb"><span>7:58</span><svg aria-hidden="true" viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top" style="border:0"><i>‹</i></div><div class="body"><h4>Interview invitation</h4><div style="display:flex;gap:10px;align-items:center"><span class="av" style="background:#123a6b">T</span><strong>Example Trading HR</strong></div><p>Dear Su Su,</p><p>Thank you for applying. We would like to invite you to an online interview for the Accounts Assistant role on Tuesday at 10:00 am.</p><p>Please reply to confirm.</p></div>
 <div class="tip"><b>Employise</b><br><span class="my">Interview အတွက် ပြင်ဆင်ဖို့ ကူညီပေးပါမယ်။</span><span class="en">We’ll help you prepare for this interview.</span></div></div></div>
 </div><div class="demobar"><span><strong id="demoCap"></strong><span class="my">နမူနာ ပြသချက်။ ဖုန်းကို နှိပ်ကြည့်ပါ။</span><span class="en">Example only. Tap the phone.</span></span><button type="button" id="demoToggle"><span class="my">ရပ်ရန်</span><span class="en">Pause</span></button></div></div>
   </div>
@@ -324,21 +340,28 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
     <p class="amount">300,000</p>
     <p class="per"><span class="my">ကျပ် (တစ်ကြိမ်တည်း)</span><span class="en">MMK, one time</span></p>
     <p class="per" data-fee hidden style="margin-top:18px"><span class="my">+ အလုပ်ရရင် ပထမလစာရဲ့ ၂၅% (တစ်ကြိမ်တည်း)</span><span class="en">+ 25% of your first month's salary if you're hired (one time)</span></p>
-    <a class="btn dark" data-msg href="#contact"><span class="my">Messenger မှာ မေးရန်</span><span class="en">Ask us on Messenger</span></a>
+    <a class="btn dark" data-msg href="https://m.me/employise"><span class="my">Messenger မှာ မေးရန်</span><span class="en">Ask us on Messenger</span></a>
   </div>
   <ul>
     <li><span class="my">၃ လစာ ဝန်ဆောင်မှု ပါဝင်ပါတယ်။ လစဉ်ကြေး မရှိပါ။</span><span class="en">Covers 3 months of help. No monthly fee.</span></li>
     <li data-fee hidden><span class="my">၂၅% ကို ပထမလစာ ရပြီးမှ ပေးရပါမယ်။ အလုပ်မရရင် ၂၅% မပေးရပါ။</span><span class="en">The 25% is due only after you receive your first salary. Not hired, no 25%.</span></li>
+    <li data-fee hidden><span class="my">ဥပမာ - လစာ S$3,000 ဆိုရင် ၂၅% က S$750 ပါ။</span><span class="en">Example: on a S$3,000 salary, 25% is S$750.</span></li>
     <li><span class="my">စာချုပ် အရင်ဖတ်ပါ။ သဘောတူမှ ငွေပေးပါ။</span><span class="en">Read the agreement first. Pay only if you agree.</span></li>
     <li><span class="my">ငွေပေးတိုင်း ပြေစာ ရပါမယ်။</span><span class="en">You get a receipt for every payment.</span></li>
     <li><span class="my">၇ ရက်အတွင်း မစရင် ငွေအပြည့် ပြန်အမ်းပါမယ်။</span><span class="en">Full refund if we don't start within 7 days.</span></li>
+    <li><span class="my">စပြီးရင် ၃ သိန်းကို ပြန်မအမ်းပါ။</span><span class="en">Once we have started, the 300,000 is not refunded.</span></li>
   </ul>
 </div></section>
 
 <section><div class="wrap two">
   <div>
-    <h2><span class="my">ဘယ်သူက ဆုံးဖြတ်တာလဲ</span><span class="en">Who decides?</span></h2>
-    <p class="lead"><span class="my">ဘယ်သူ့ကို ခန့်မလဲဆိုတာ အလုပ်ရှင်က ဆုံးဖြတ်တာပါ။ ဗီဇာနဲ့ ခရီးစဉ် မစီစဉ်ပေးပါ။</span><span class="en">The employer decides who to hire. We don't arrange visas or travel.</span></p>
+    <h2><span class="my">ငွေမပေးခင် သိထားပါ</span><span class="en">Know this before you pay</span></h2>
+    <ul class="plain">
+      <li><span class="my">ဘယ်သူ့ကို ခန့်မလဲဆိုတာ အလုပ်ရှင်က ဆုံးဖြတ်တာပါ</span><span class="en">The employer decides who to hire</span></li>
+      <li><span class="my">Submit ကို သင်ကိုယ်တိုင် နှိပ်ရပါမယ်</span><span class="en">You press submit yourself</span></li>
+      <li><span class="my">ဗီဇာနဲ့ ခရီးစဉ် မစီစဉ်ပေးပါ</span><span class="en">We don't arrange visas or travel</span></li>
+      <li><span class="my">မရှိတဲ့ အတွေ့အကြုံကို CV ထဲ မထည့်ပေးပါ</span><span class="en">We won't add experience you don't have</span></li>
+    </ul>
   </div>
   <div>
     <h2><span class="my">အလုပ်လိမ်တွေကို သတိထားပါ</span><span class="en">Spot a job scam</span></h2>
@@ -370,6 +393,8 @@ footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px soli
       <p><span class="my">၃ လပြည့်ရင် ဝန်ဆောင်မှု ပြီးပါပြီ။ စပြီးသား ဝန်ဆောင်ခကို ပြန်မအမ်းပါ။ ဒါကြောင့် ငွေမပေးခင် video call မှာ အားလုံး မေးပါ။</span><span class="en">The service ends after 3 months. The fee isn’t refunded once we’ve started, so please ask everything on the video call before you pay.</span></p></details>
     <details><summary><span class="my">English မကောင်းရင် ရလား။</span><span class="en">What if my English isn't good?</span></summary>
       <p><span class="my">အလုပ်ပေါ် မူတည်ပါတယ်။ Video call မှာ သင့်အဆင့်နဲ့ ဘယ်အလုပ်တွေ ဖြစ်နိုင်လဲ ပြောပြပါမယ်။</span><span class="en">It depends on the job. On the call we'll tell you which jobs are realistic at your level.</span></p></details>
+    <details><summary><span class="my">Password ပေးရမလား။</span><span class="en">Do I have to share a password?</span></summary>
+      <p><span class="my">မပေးရပါ။ Email နဲ့ အလုပ် website တွေကို သင်ကိုယ်တိုင်ပဲ ဝင်ပါ။ Employise နာမည်နဲ့ password တောင်းလာရင် မပေးပါနဲ့။</span><span class="en">No. Only you sign in to your email and job sites. If anyone asks for a password in our name, don’t share it.</span></p></details>
     <details><summary><span class="my">ကိုယ့် CV ကို ဘယ်လို သိမ်းထားလဲ။</span><span class="en">What happens to my CV?</span></summary>
       <p><span class="my">အလုပ်လျှောက်ဖို့အတွက်ပဲ သုံးပါတယ်။ လျှောက်လွှာ ပြင်ဆင်ရာမှာ AI tool တွေ သုံးနိုင်ပါတယ်။ ဖျက်ပေးဖို့ အချိန်မရွေး တောင်းဆိုနိုင်ပါတယ်။</span><span class="en">We use it only to help you apply, and may use AI tools to prepare your applications. You can ask us to delete it at any time.</span></p></details>
   </div>
@@ -394,7 +419,7 @@ Experience:</span></pre>
 </div></section>
 </main>
 
-<div class="bottom" id="bottom"><a class="btn" data-msg href="#contact"><span class="my">Messenger မှာ စာပို့ရန်</span><span class="en">Message us on Messenger</span></a></div>
+<div class="bottom" id="bottom"><a class="btn" data-msg href="https://m.me/employise"><span class="my">Messenger မှာ စာပို့ရန်</span><span class="en">Message us on Messenger</span></a></div>
 
 <footer><div class="wrap">© 2026 Employise</div></footer>
 
