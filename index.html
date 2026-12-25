@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employise | အလုပ်လျှောက်ရာမှာ ကူညီပေးမယ်</title>
+<meta name="description" content="CV fixing, job matching and application help for Burmese job seekers.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0a'/%3E%3Cpath d='M8 8h12v4h-8v2h7v4h-7v2h8v4H8z' fill='%23fff'/%3E%3Ccircle cx='25' cy='22' r='2.4' fill='%23c6ff00'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Noto+Sans+Myanmar:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<script>
+/* ===== EDIT THESE BEFORE PUBLISHING ===== */
+const SITE = {
+  pageLink: "https://www.facebook.com/employise",
+  showSuccessFee: true,  // true shows the 25% fee, false hides it
+  messageLink: "https://m.me/employise",  // opens a Messenger chat with your Facebook page
+  ownerName: "",    // your real name (the "who you talk to" section stays hidden until this is set)
+  ownerPhoto: ""    // photo file placed next to this page, e.g. "me.jpg"
+};
+</script>
+
+<style>
+:root{
+  --bg:#0a0a0a; --panel:#13150f; --line:#2b2f22; --text:#f5f6f0; --soft:#b4b8a8; --lime:#c6ff00;
+  --font:"Manrope","Noto Sans Myanmar",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 17px/1.65 var(--font);overflow-x:hidden}
+html[lang=my] body{line-height:1.95}
+html[lang=my] .en,html[lang=en] .my{display:none!important}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--lime);outline-offset:4px;border-radius:8px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-weight:800;text-wrap:balance}
+html[lang=en] h1,html[lang=en] h2{letter-spacing:-.03em}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.2}
+html[lang=my] h2{font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.7}
+section{padding:72px 0}
+.lead{color:var(--soft);max-width:60ch;margin-top:12px}
+
+header{position:sticky;top:0;z-index:5;background:rgba(10,10,10,.92);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.03em;text-decoration:none}
+.logo b{color:var(--lime)}
+nav{display:flex;gap:4px;margin-left:auto;margin-right:20px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.95rem;color:var(--soft)}
+nav a:hover{color:var(--text)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px}
+.lang button{font:700 14px/1 var(--font);min-height:38px;padding:0 14px;border:0;border-radius:99px;background:none;color:var(--soft);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--text);color:#0a0a0a}
+
+.hero{padding:72px 0 84px;position:relative;background:radial-gradient(60% 70% at 50% 100%,#263000 0,transparent 100%)}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:linear-gradient(90deg,transparent,var(--lime) 30% 70%,transparent);box-shadow:0 0 28px 3px rgba(198,255,0,.4)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero .wrap>*{min-width:0}
+h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.06}
+html[lang=my] h1{font-size:clamp(1.75rem,4.3vw,2.7rem);line-height:1.65}
+h1 em{font-style:normal;color:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;margin-top:28px;border-radius:14px;background:var(--lime);color:#0a0a0a;font-weight:800;text-decoration:none;transition:background .15s}
+.btn:hover{background:#dcff66}
+.btn.dark{background:#0a0a0a;color:#fff}.btn.dark:hover{background:#2a2d22}
+.btn.line{background:none;color:var(--text);border:1px solid #59604a;margin-left:10px}.btn.line:hover{background:#1a1d14}
+.note{margin-top:14px;color:var(--soft);font-size:.92rem}
+
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+.tag{font-size:.82rem;color:var(--soft)}
+.three h2{font-size:1.25rem}
+.only{list-style:none;padding:0;margin-top:14px;counter-reset:o}
+.only li{counter-increment:o;position:relative;padding:14px 0 14px 54px;border-top:1px solid var(--line)}
+.only li:before{content:counter(o);position:absolute;left:0;top:18px;width:36px;height:36px;border-radius:50%;background:var(--lime);color:#0a0a0a;font-weight:800;line-height:36px;text-align:center}
+.only small{display:block;font-size:.95rem;color:var(--soft)}
+.help{list-style:none;padding:0;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.help li{padding:18px 0;border-top:1px solid var(--line)}
+.help h3{font-size:1.15rem;line-height:1.6}
+.help p{color:var(--soft)}
+.copy{margin-top:24px;max-width:480px}
+.copy pre{font:inherit;white-space:pre-wrap;margin:6px 0 14px}
+.copy button{font:700 1rem/1.4 var(--font);color:var(--text);background:none;border:1px solid #59604a;border-radius:12px;min-height:48px;padding:0 20px;cursor:pointer}
+.bottom{display:none}
+.how{display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:start;margin-top:36px}
+.how>*{min-width:0}
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;display:grid;grid-template-columns:44px 1fr;padding:18px 0;border-top:1px solid var(--line);align-items:baseline}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li:before{content:counter(s);font-size:1.5rem;font-weight:800;color:var(--soft);line-height:1}
+.steps li.on:before{color:var(--lime)}
+.steps li.on:after{content:"";position:absolute;top:-1px;left:0;height:2px;width:100%;background:var(--lime);transform-origin:left;animation:grow 9.5s linear both}
+.how.paused .steps li.on:after{animation:none}
+.stepbtn{font:inherit;color:inherit;background:none;border:0;padding:0;min-height:44px;text-align:left;cursor:pointer}
+.stepbtn:hover{color:var(--lime)}
+.steps h3{font-size:1.12rem;line-height:1.6}
+.steps p{grid-column:2;color:var(--soft)}
+
+.demo{position:sticky;top:76px}
+.stage{position:relative;width:316px;height:620px;margin-inline:auto;background:#000;border:9px solid #23261d;border-radius:46px;box-shadow:0 0 0 2px #454a3a,0 30px 70px rgba(0,0,0,.6);overflow:hidden}
+.stage:before{content:"";position:absolute;z-index:9;top:9px;left:50%;width:84px;height:23px;margin-left:-42px;border-radius:20px;background:#000}
+.scene{position:absolute;inset:0;display:none;flex-direction:column;background:#fff;color:#111;font-size:13.5px;line-height:1.55;text-align:left}
+html[lang=my] .scene{line-height:1.75}
+.scene.on{display:flex}
+.sb{display:flex;justify-content:space-between;align-items:center;height:42px;padding:4px 24px 0;font:700 13px/1 var(--font);flex:none}
+.sb svg{height:12px;fill:currentColor}
+.scene button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+.demobar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;min-height:92px;color:var(--soft);font-size:.85rem}
+.demobar strong{display:block;color:var(--text);font-size:1rem}
+.demobar button{flex:none;font:700 .85rem/1 var(--font);color:var(--text);background:none;border:1px solid var(--line);border-radius:99px;min-height:44px;padding:0 18px;cursor:pointer}
+.in{animation:rise .35s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+/* finger tap */
+.hot{position:relative}
+.hot:after{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:rgba(90,90,90,.4);border:2px solid rgba(255,255,255,.85);opacity:0;pointer-events:none;animation:tap 1.1s var(--t,7s) both}
+/* chat */
+.top{display:flex;align-items:center;gap:10px;padding:6px 14px 10px;border-bottom:1px solid #e6e6e6;flex:none}
+.top i{font:400 26px/1 var(--font);color:#1769e0}
+.av{width:36px;height:36px;border-radius:50%;background:#0a0a0a;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+.av b{color:var(--lime)}
+.top strong{display:block;line-height:1.3;font-size:15px}.top small{color:#6a6a6a;font-size:11.5px;line-height:1.3;display:block}
+.msgs{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;padding:10px 12px;overflow:hidden}
+.m{max-width:82%;padding:7px 13px;border-radius:18px;background:#eeeff2;width:fit-content}
+.m.r{align-self:flex-end;background:#1769e0;color:#fff}
+.file{display:flex;gap:10px;align-items:center;font-weight:700;font-size:13px;line-height:1.35}
+.file svg{width:26px;flex:none}.file small{display:block;font-weight:400;color:#666}
+.scene .quick{align-self:flex-end;border:1.5px solid #1769e0;color:#1769e0;font-weight:700;border-radius:18px;padding:6px 16px;min-height:38px}
+.comp{display:flex;align-items:center;gap:10px;padding:8px 12px 24px;flex:none;color:#1769e0;font-size:20px}
+.comp div{position:relative;flex:1;height:36px;border-radius:18px;background:#eeeff2;color:#777;font:400 14px/36px var(--font);padding-left:14px}
+.comp u{position:absolute;inset:0;padding-left:14px;border-radius:18px;background:#eeeff2;color:#111;text-decoration:none;opacity:0;animation:typed 1.5s .3s both}
+.oldl{color:#8a8a8a;text-decoration:line-through #c23b22 2px;font-size:12.5px}
+.newl{font-weight:700;background:#e9ffa3;border-radius:5px;padding:1px 6px;font-size:12.5px}
+/* job cards in chat */
+.jc{border:1px solid #dcdfe4;border-radius:16px;padding:11px 13px;width:90%;background:#fff}
+.jc h4{font-size:14px;line-height:1.4}.jc small{color:#666;display:block}
+.jc p{font-size:12.5px;line-height:1.6}.jc p b{color:#2d8a2d}.jc p b.w{color:#b56a00}
+.scene .open{display:block;width:100%;min-height:38px;margin-top:8px;border-radius:10px;background:#e7f0fd;color:#1769e0;font-weight:700}
+/* video call */
+.call{background:#17191c;color:#fff}
+.call .vid{position:absolute;inset:0;background:linear-gradient(#3d4348,#23272a 60%,#15171a);display:grid;place-items:end center}
+.call .vid svg{width:290px;fill:#7d868c}
+.call .vid img{width:100%;height:100%;object-fit:cover}
+.call>*{position:relative}
+.who{text-align:center;text-shadow:0 1px 4px #000}.who strong{font-size:17px;display:block}
+.self{position:absolute!important;right:14px;top:100px;width:84px;height:118px;border-radius:14px;background:#59606a;overflow:hidden;display:grid;place-items:end center;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.self svg{width:76px;fill:#aab2bb;margin-bottom:-4px}
+.share{background:#fff;color:#111;border-radius:12px;margin:auto 14px 10px;padding:13px 15px;font-size:12.5px;display:grid;gap:7px}
+.share .ln{height:6px;border-radius:6px;background:#dcdedf}
+.mark{width:fit-content;padding:1px 9px;border:2px solid #e0452b;border-radius:20px;animation:pop .4s 1.6s both}
+.sub{margin:0 14px 14px;text-align:center;background:rgba(0,0,0,.62);border-radius:10px;padding:7px 12px}
+.ctl{display:flex;justify-content:center;gap:16px;padding-bottom:30px}
+.ctl span,.scene .ctl button{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center}
+.scene .ctl button{background:#e0342b}.ctl svg{width:22px;fill:#fff}
+/* employer form */
+.url{margin:2px 12px 10px;background:#eceef0;border-radius:12px;text-align:center;font-size:12.5px;padding:6px;flex:none}
+.form{padding:4px 18px;display:grid;gap:9px}
+.form h4{font-size:18px;line-height:1.3}.form>small{color:#666;margin-top:-7px}
+.form label{font-weight:600;font-size:12px;display:grid;gap:3px;line-height:1.4}
+.form label div{border:1px solid #b9bec5;border-radius:7px;padding:8px 10px;font-weight:400;font-size:13px;min-height:37px;line-height:1.5}
+.form label span{display:block;clip-path:inset(0);animation:wipe .7s var(--d) both}
+.scene .sbm{background:#123a6b;color:#fff;font-weight:700;border-radius:8px;min-height:44px;margin-top:3px}
+.sheet{position:absolute;inset:auto 0 0;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -8px 40px rgba(0,0,0,.3);padding:24px 24px 38px;text-align:center;animation:up .4s 7.3s both}
+.sheet b{display:grid;place-items:center;width:50px;height:50px;margin:0 auto 8px;border-radius:50%;background:#2d8a2d;color:#fff;font-size:24px}
+/* inbox */
+.srch{margin:2px 14px 8px;background:#edf1f8;border-radius:24px;padding:9px 18px;color:#555;flex:none}
+.scene .mail{display:grid;grid-template-columns:38px 1fr;gap:12px;padding:10px 14px;text-align:left;width:100%;line-height:1.45}
+.mail .av{width:38px;height:38px}
+.mail div{min-width:0}.mail strong,.mail span.l{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mail .l{color:#5b5b5b;font-size:12.5px}.mail.un .s{font-weight:700}.mail .s{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mail.un{animation:mailin .5s 2.2s both}
+.read{position:absolute;inset:0;background:#fff;display:flex;flex-direction:column;animation:side .35s 5.6s both}
+.read.now{animation-delay:0s}
+.read .body{padding:6px 18px;display:grid;gap:12px}
+.read h4{font-size:19px;line-height:1.35;font-weight:700}
+.tip{margin:auto 14px 30px;background:#0a0a0a;color:#fff;border-radius:14px;padding:12px 15px}
+.tip b{color:var(--lime)}
+@keyframes tap{0%{opacity:0;transform:scale(1.7)}45%{opacity:1;transform:scale(1)}60%{opacity:1;transform:scale(.72)}100%{opacity:0;transform:scale(1.2)}}
+@keyframes typed{0%,99%{opacity:1}0%{clip-path:inset(0 100% 0 0)}60%{clip-path:inset(0)}100%{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(1.5)}}
+@keyframes up{from{transform:translateY(110%)}}
+@keyframes side{from{transform:translateX(105%)}}
+@keyframes mailin{from{opacity:0;margin-top:-62px}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}}
+
+.price{background:var(--lime);color:#0a0a0a}
+.price .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.amount{font-size:clamp(2.6rem,8vw,4.6rem);font-weight:800;line-height:1.05;letter-spacing:-.04em;margin-top:12px;font-variant-numeric:tabular-nums}
+.per{font-weight:700;font-size:1.1rem}
+.price ul{list-style:none;padding:0}
+.price li{padding:12px 0;border-top:1px solid rgba(10,10,10,.25);font-weight:500}
+.price li:first-child{border-top:0}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.plain{list-style:none;padding:0;margin-top:20px}
+.plain li{padding:13px 0;border-top:1px solid var(--line)}
+
+.owner{display:flex;gap:28px;align-items:center}
+.owner img{width:132px;height:132px;object-fit:cover;border-radius:18px}
+[hidden]{display:none!important}
+
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:18px 0}
+details p{color:var(--soft);padding-bottom:20px;max-width:65ch}
+.faq{margin-top:28px}
+.contact{border-top:1px solid var(--line)}
+footer{padding:28px 0 40px;color:var(--soft);font-size:.9rem;border-top:1px solid var(--line)}
+
+@media(max-width:800px){
+  section{padding:56px 0}
+  html{scroll-padding-top:120px}
+  header .wrap{height:auto;flex-wrap:wrap;padding-top:8px}
+  nav{order:3;width:100%;margin:2px 0 0;justify-content:space-between;gap:0}
+  nav a{padding:0 4px;font-size:.88rem}
+  .hero{padding:44px 0 60px}
+  .hero .wrap,.price .wrap,.two{grid-template-columns:minmax(0,1fr);gap:36px}
+  .help{grid-template-columns:1fr;margin-top:18px}
+  .help li{padding:14px 0}
+  .how{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:24px}
+  .demo{position:static;order:-1;scroll-margin-top:-8px}
+  .demobar{max-width:316px;margin-inline:auto}
+  .btn{width:100%}
+  .btn.line{margin:12px 0 0}
+  .bottom{display:block;position:fixed;inset:auto 0 0;z-index:6;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.95);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}
+  .bottom.show{transform:none;visibility:visible}
+  .bottom .btn{margin:0;width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#top">EMPLOYISE<b>.</b></a>
+  <nav aria-label="Menu"><a href="#steps"><span class="my">အဆင့်များ</span><span class="en">How it works</span></a><a href="#price"><span class="my">ဈေးနှုန်း</span><span class="en">Price</span></a><a href="#faq"><span class="my">မေးခွန်းများ</span><span class="en">Questions</span></a><a href="#contact"><span class="my">ဆက်သွယ်ရန်</span><span class="en">Contact</span></a></nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="my" aria-pressed="true" lang="my">မြန်မာ</button>
+    <button type="button" data-set="en" aria-pressed="false" lang="en">English</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>
+      <span class="my">အလုပ်ရှာရတာ <em>တစ်ယောက်တည်း မဟုတ်တော့ဘူး။</em></span>
+      <span class="en">Stop job hunting <em>alone.</em></span>
+    </h1>
+    <p class="lead">
+      <span class="my">CV ပြင်ပေးမယ်။ ကိုက်ညီတဲ့ အလုပ်တွေ ရှာပေးမယ်။ လျှောက်လွှာ ပြင်ဆင်ပေးမယ်။ သင်က စစ်ပြီး submit နှိပ်ရုံပါပဲ။</span>
+      <span class="en">We fix your CV, find jobs that fit you, and prepare each application. You check it and press submit.</span>
+    </p>
+    <a class="btn" data-msg href="#contact"><span class="my">Video call အခမဲ့ တောင်းဆိုရန်</span><span class="en">Ask for a free video call</span></a>
+    <p class="note"><span class="my">စင်ကာပူ၊ ဂျပန်နဲ့ အခြားနိုင်ငံများ</span><span class="en">Singapore, Japan and other countries</span></p>
+  </div>
+
+  <div class="card three">
+    <h2><span class="my">သင်လုပ်ရမှာ ၃ ခုပဲ</span><span class="en">You only do 3 things</span></h2>
+    <ol class="only">
+      <li><b><span class="my">စာပို့ပါ</span><span class="en">Message us</span></b><small><span class="my">Facebook Messenger မှာ</span><span class="en">On Facebook Messenger</span></small></li>
+      <li><b><span class="my">CV စစ်ပါ</span><span class="en">Check your CV</span></b><small><span class="my">အားလုံး မှန်ရဲ့လား</span><span class="en">Is everything true?</span></small></li>
+      <li><b><span class="my">Submit နှိပ်ပါ</span><span class="en">Press submit</span></b><small><span class="my">အလုပ်တစ်ခုကို ၂ မိနစ်ခန့်</span><span class="en">About 2 minutes per job</span></small></li>
+    </ol>
+    <p class="note"><span class="my">App သွင်းစရာ မလိုပါ။</span><span class="en">No app to install.</span></p>
+  </div>
+</div></section>
+
+<section id="help"><div class="wrap">
+  <h2><span class="my">သင့်ကို ဘယ်လို ကူညီမလဲ</span><span class="en">How we help you</span></h2>
+  <ul class="help">
+    <li><h3><span class="my">CV ပြင်ပေးမယ်</span><span class="en">We fix your CV</span></h3><p><span class="my">ပိုရှင်းအောင် ပြင်မယ်။ မှန်တာကိုပဲ ရေးမယ်။</span><span class="en">Clearer and stronger, using only what is true.</span></p></li>
+    <li><h3><span class="my">အလုပ်ရှာပေးမယ်</span><span class="en">We find jobs for you</span></h3><p><span class="my">အလုပ်လုပ်ရက်တိုင်း ကိုက်ညီတဲ့ အလုပ် ၅ ခုခန့်။</span><span class="en">About 5 matching jobs each working day.</span></p></li>
+    <li><h3><span class="my">ဘာကြောင့် ကိုက်ညီလဲ ပြောပြမယ်</span><span class="en">We explain each match</span></h3><p><span class="my">ဘာကိုက်ညီပြီး ဘာလိုနေသေးလဲ သိရမယ်။</span><span class="en">You see what fits and what is missing.</span></p></li>
+    <li><h3><span class="my">လျှောက်လွှာ ပြင်ဆင်ပေးမယ်</span><span class="en">We prepare your application</span></h3><p><span class="my">Cover letter နဲ့ အဖြေတွေ အဆင်သင့် ရမယ်။</span><span class="en">Your cover letter and answers are ready to use.</span></p></li>
+    <li><h3><span class="my">အပတ်တိုင်း report ပို့မယ်</span><span class="en">We report every week</span></h3><p><span class="my">ဘာတွေ ပို့ပြီးပြီ၊ ဘယ်သူ ပြန်စာပို့လဲ။</span><span class="en">What was sent and who replied.</span></p></li>
+    <li><h3><span class="my">Interview ပြင်ဆင်ပေးမယ်</span><span class="en">We prepare you for interviews</span></h3><p><span class="my">မေးလေ့ရှိတဲ့ မေးခွန်းတွေ အတူ လေ့ကျင့်မယ်။</span><span class="en">We practise the common questions together.</span></p></li>
+  </ul>
+</div></section>
+
+<section id="steps" style="padding-top:0"><div class="wrap">
+  <h2><span class="my">အဆင့်ဆင့် ဘယ်လို လုပ်မလဲ</span><span class="en">How it works</span></h2>
+  <div class="how" id="how">
+  <ol class="steps">
+    <li class=on><h3><button type="button" class="stepbtn"><span class="my">“JOB” လို့ စာပို့ပါ</span><span class="en">Message us “JOB”</span></button></h3>
+      <p><span class="my">လုပ်ချင်တဲ့ အလုပ်၊ နိုင်ငံနဲ့ အတွေ့အကြုံကို ပြောပြပါ။</span><span class="en">Tell us the job, the country and your experience.</span></p></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">Video call ပြောမယ်</span><span class="en">We talk on video</span></button></h3>
+      <p><span class="my">CV ကို အတူကြည့်မယ်။ အခွင့်အလမ်း နည်းရင် ပွင့်ပွင့်လင်းလင်း ပြောပြမယ်။</span><span class="en">We go through your CV together. If your chances are low, we tell you.</span></p></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">စာချုပ်ဖတ်ပြီး CV အသစ် ရမယ်</span><span class="en">Agree, then get your new CV</span></button></h3>
+      <p><span class="my">သဘောတူမှ စပါမယ်။ မရှိတဲ့ အတွေ့အကြုံကို ဘယ်တော့မှ မထည့်ပါ။</span><span class="en">We start only if you agree. We never invent experience.</span></p></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">ကိုက်ညီတဲ့ အလုပ်တွေ ရမယ်</span><span class="en">Get jobs that fit you</span></button></h3>
+      <p><span class="my">အလုပ်လုပ်ရက်တိုင်း ၅ ခုခန့်၊ ဘာကြောင့် ကိုက်ညီလဲဆိုတာနဲ့အတူ။</span><span class="en">About 5 each working day, with the reason each one fits.</span></p></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">သင်က စစ်ပြီး ပို့မယ်</span><span class="en">You check and submit</span></button></h3>
+      <p><span class="my">အဖြေတွေ အဆင်သင့် ပြင်ပေးထားမယ်။ သင့် password ကို ဘယ်တော့မှ မတောင်းပါ။</span><span class="en">Your answers are ready to paste. We never ask for your passwords.</span></p></li>
+    <li><h3><button type="button" class="stepbtn"><span class="my">ပြန်စာတွေ သင့် email ထဲ ရောက်မယ်</span><span class="en">Replies come to your email</span></button></h3>
+      <p><span class="my">အပတ်တိုင်း report ပို့မယ်။ Interview ရရင် ပြင်ဆင်ဖို့ ကူညီမယ်။</span><span class="en">You get a weekly report. If you get an interview, we help you prepare.</span></p></li>
+  </ol>
+  <div class="demo"><div class="stage" role="group" aria-label="Example phone screens">
+<div class="scene on"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in r" style="--d:1.7s">JOB</div><div class="m in " style="--d:2.9s"><span class="my">မင်္ဂလာပါ။ ဘယ်အလုပ်၊ ဘယ်နိုင်ငံကို သွားချင်လဲ။ အတွေ့အကြုံ ဘယ်လောက်ရှိလဲ။</span><span class="en">Hello! Which job, which country, and how much experience do you have?</span></div><div class="m in r" style="--d:4.7s"><span class="my">စာရင်းကိုင်ပါ။ စင်ကာပူ။ ၃ နှစ် ရှိပါတယ်။</span><span class="en">Accounts. Singapore. 3 years.</span></div><div class="m in " style="--d:6.1s"><span class="my">ဒီည ၈ နာရီ video call ပြောလို့ ရမလား။ CV ကို အတူကြည့်မယ်။</span><span class="en">Can we video call tonight at 8? We’ll look at your CV together.</span></div><button type="button" class="quick hot in" data-next style="--d:7s;--t:7.9s"><span class="my">ရပါတယ်</span><span class="en">Yes, 8 is fine</span></button></div><div class="comp"><span>+</span><div>Aa<u>JOB</u></div><span>➤</span></div></div>
+<div class="scene call"><div class="vid" id="callFace"><svg viewBox="0 0 24 40"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9.500 10-9.500S22 18 22 24v16H2z"/></svg></div><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="who"><strong>Employise</strong>12:04</div><div class="self"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M2 24c0-6 4-9.500 10-9.500S22 18 22 24z"/></svg></div>
+<div class="share in" style="--d:.8s"><strong>CV · Su Su</strong><div class="ln" style="width:80%"></div><div class="mark"><span class="my">စာရင်းကိုင် လုပ်ဖူးတယ်</span><span class="en">Did accounts</span></div><div class="ln" style="width:65%"></div></div>
+<div class="sub in" style="--d:2.6s"><span class="my">“ဒီစာကြောင်းက မရှင်းဘူး။ နေ့စဉ် ဘာလုပ်ခဲ့ရလဲ။”</span><span class="en">“This line is too vague. What did you do each day?”</span></div>
+<div class="ctl"><span><svg viewBox="0 0 24 24"><path d="M12 15a3.500 3.500 0 003.500-3.500v-6a3.500 3.500 0 00-7 0v6A3.500 3.500 0 0012 15zm6-3.500a6 6 0 01-12 0H4a8 8 0 007 7.900V23h2v-3.600a8 8 0 007-7.900z"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M3 6h12a2 2 0 012 2v8a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2zm15 4l5-3v10l-5-3z"/></svg></span><button type="button" class="hot" data-next aria-label="End call" style="--t:7.6s"><svg viewBox="0 0 24 24"><path d="M12 9c-4 0-8 1-10 3.500-.8 1-.6 2.500 0 3.500.5.800 1.500 1 2.300.600l2.700-1.300c.6-.3 1-.900 1-1.600v-1.300a13 13 0 018 0v1.300c0 .7.400 1.300 1 1.600l2.700 1.300c.8.400 1.800.200 2.300-.600.6-1 .8-2.500 0-3.500C20 10 16 9 12 9z"/></svg></button></div></div>
+<div class="scene"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><div class="file"><svg viewBox="0 0 26 32"><path fill="#d93a2b" d="M3 0h14l9 9v20a3 3 0 01-3 3H3a3 3 0 01-3-3V3a3 3 0 013-3z"/><path fill="#fff" opacity=".5" d="M17 0l9 9h-9z"/><text x="4" y="24" font-size="8.500" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></svg><span>Agreement.pdf<small><span class="my">အရင်ဖတ်ပါ</span><span class="en">Please read first</span></small></span></div></div><div class="m in " style="--d:1.2s"><span class="my">သဘောတူမှပဲ ဆက်လုပ်ပါမယ်။</span><span class="en">We only start if you agree.</span></div><div class="m in r" style="--d:2.6s"><span class="my">ဖတ်ပြီးပါပြီ။ သဘောတူပါတယ်။</span><span class="en">I’ve read it. I agree.</span></div><div class="m in " style="--d:4s"><div class="file"><svg viewBox="0 0 26 32"><path fill="#d93a2b" d="M3 0h14l9 9v20a3 3 0 01-3 3H3a3 3 0 01-3-3V3a3 3 0 013-3z"/><path fill="#fff" opacity=".5" d="M17 0l9 9h-9z"/><text x="4" y="24" font-size="8.500" font-weight="800" fill="#fff" font-family="sans-serif">PDF</text></svg><span>CV_SuSu_new.pdf<small><span class="my">CV အသစ်</span><span class="en">Your new CV</span></small></span></div></div><div class="m in " style="--d:5.1s"><span class="oldl"><span class="my">စာရင်းကိုင် လုပ်ဖူးတယ်</span><span class="en">Did accounts</span></span><br><span class="newl"><span class="my">လစဉ်စာရင်းပိတ် အတွေ့အကြုံ ၃ နှစ်</span><span class="en">3 years closing monthly accounts</span></span></div><div class="m in " style="--d:6.2s"><span class="my">အားလုံး မှန်ရဲ့လား။</span><span class="en">Is everything true?</span></div><button type="button" class="quick hot in" data-next style="--d:7s;--t:7.9s"><span class="my">မှန်ပါတယ်</span><span class="en">Yes, it’s correct</span></button></div><div class="comp"><span>+</span><div>Aa</div><span>➤</span></div></div>
+<div class="scene"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top"><i>‹</i><span class="av">E</span><div><strong>Employise</strong><small>Facebook Page</small></div></div><div class="msgs"><div class="m in " style="--d:0.3s"><span class="my">မင်္ဂလာပါ။ ဒီနေ့အတွက် အလုပ်တွေပါ။</span><span class="en">Good morning. Here are today’s jobs.</span></div><div class="jc in" style="--d:1.4s"><h4>Accounts Assistant</h4><small>Example Trading · Singapore · S$2,900</small><p><b>✓</b> <span class="my">အတွေ့အကြုံ ၃ နှစ် ကိုက်ညီတယ်</span><span class="en">Your 3 years match</span></p><p><b class="w">!</b> <span class="my">Xero လိုတယ်၊ သင့် CV မှာ မပါဘူး</span><span class="en">Wants Xero, not in your CV</span></p><button type="button" class="open hot" data-next style="--t:7.4s"><span class="my">အလုပ်ကို ဖွင့်ရန်</span><span class="en">Open job</span></button></div>
+<div class="jc in" style="--d:3s"><h4>Accounts Clerk</h4><small>Sample Foods · Singapore · S$2,600</small><p><b>✓</b> <span class="my">လစဉ်စာရင်းပိတ် လုပ်ဖူးတယ်</span><span class="en">You’ve closed monthly accounts</span></p></div><div class="m in " style="--d:4.6s"><span class="my">CV၊ cover letter နဲ့ အဖြေတွေ အဆင်သင့်ပါ။ Copy ကူးပြီး ထည့်ရုံပါပဲ။</span><span class="en">CV, cover letter and answers are ready. Just copy and paste.</span></div></div><div class="comp"><span>+</span><div>Aa</div><span>➤</span></div></div>
+<div class="scene"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="url">careers.example.com</div><div class="form"><h4>Accounts Assistant</h4><small>Example Trading · Singapore</small>
+<label>Full name<div><span style="--d:.6s">Su Su</span></div></label>
+<label>Email<div><span style="--d:1.500s">susu.jobs@example.com</span></div></label>
+<label>Resume<div><span style="--d:2.500s">📎 CV_SuSu_new.pdf</span></div></label>
+<label>Why are you a good fit?<div style="min-height:78px"><span style="--d:3.600s">I have 3 years of experience closing monthly accounts and would like to bring that to your team.</span></div></label>
+<button type="button" class="sbm hot" data-next style="--t:6.2s">Submit application</button></div>
+<div class="sheet"><b>✓</b><strong>Application received</strong><br><span class="my">သင်ကိုယ်တိုင် ပို့ပြီးပါပြီ။</span><span class="en">You sent it yourself.</span></div></div>
+<div class="scene"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="srch">Search in mail</div><button type="button" class="mail un hot" id="openMail" style="--t:4.500s"><span class="av" style="background:#123a6b">T</span><div><strong>Example Trading HR</strong><span class="s">Interview invitation</span><span class="l">Dear Su Su, we would like to</span></div></button><div class="mail"><span class="av">E<b>.</b></span><div><strong>Employise</strong><span class="s"><span class="my">အပတ်စဉ် report</span><span class="en">Your weekly report</span></span><span class="l"><span class="my">ပို့ပြီး ၂၅ · ပြန်စာ ၂</span><span class="en">25 sent · 2 replies</span></span></div></div>
+<div class="mail"><span class="av" style="background:#8a4b2a">S</span><div><strong>Sample Foods</strong><span class="s">Your application</span><span class="l">Sorry, we have chosen another</span></div></div>
+<div class="read" id="mailBody"><div class="sb"><span>7:58</span><svg viewBox="0 0 46 12"><path d="M0 8h3v4H0zM5 5h3v7H5zM10 2.500h3V12h-3zM15 0h3v12h-3z"/><path d="M23 1h18a2 2 0 012 2v6a2 2 0 01-2 2H23a2 2 0 01-2-2V3a2 2 0 012-2zM44 4h2v4h-2z"/></svg></div><div class="top" style="border:0"><i>‹</i></div><div class="body"><h4>Interview invitation</h4><div style="display:flex;gap:10px;align-items:center"><span class="av" style="background:#123a6b">T</span><strong>Example Trading HR</strong></div><p>Dear Su Su,</p><p>Thank you for applying. We would like to invite you to an online interview for the Accounts Assistant role on Tuesday at 10:00 am.</p><p>Please reply to confirm.</p></div>
+<div class="tip"><b>Employise</b><br><span class="my">Interview အတွက် ပြင်ဆင်ဖို့ ကူညီပေးပါမယ်။</span><span class="en">We’ll help you prepare for this interview.</span></div></div></div>
+</div><div class="demobar"><span><strong id="demoCap"></strong><span class="my">နမူနာ ပြသချက်။ ဖုန်းကို နှိပ်ကြည့်ပါ။</span><span class="en">Example only. Tap the phone.</span></span><button type="button" id="demoToggle"><span class="my">ရပ်ရန်</span><span class="en">Pause</span></button></div></div>
+  </div>
+</div></section>
+
+<section class="price" id="price"><div class="wrap">
+  <div>
+    <h2><span class="my">ဈေးနှုန်း</span><span class="en">Price</span></h2>
+    <p class="amount">300,000</p>
+    <p class="per"><span class="my">ကျပ် (တစ်ကြိမ်တည်း)</span><span class="en">MMK, one time</span></p>
+    <p class="per" data-fee hidden style="margin-top:18px"><span class="my">+ အလုပ်ရရင် ပထမလစာရဲ့ ၂၅% (တစ်ကြိမ်တည်း)</span><span class="en">+ 25% of your first month's salary if you're hired (one time)</span></p>
+    <a class="btn dark" data-msg href="#contact"><span class="my">Messenger မှာ မေးရန်</span><span class="en">Ask us on Messenger</span></a>
+  </div>
+  <ul>
+    <li><span class="my">၃ လစာ ဝန်ဆောင်မှု ပါဝင်ပါတယ်။ လစဉ်ကြေး မရှိပါ။</span><span class="en">Covers 3 months of help. No monthly fee.</span></li>
+    <li data-fee hidden><span class="my">၂၅% ကို ပထမလစာ ရပြီးမှ ပေးရပါမယ်။ အလုပ်မရရင် ၂၅% မပေးရပါ။</span><span class="en">The 25% is due only after you receive your first salary. Not hired, no 25%.</span></li>
+    <li><span class="my">စာချုပ် အရင်ဖတ်ပါ။ သဘောတူမှ ငွေပေးပါ။</span><span class="en">Read the agreement first. Pay only if you agree.</span></li>
+    <li><span class="my">ငွေပေးတိုင်း ပြေစာ ရပါမယ်။</span><span class="en">You get a receipt for every payment.</span></li>
+    <li><span class="my">၇ ရက်အတွင်း မစရင် ငွေအပြည့် ပြန်အမ်းပါမယ်။</span><span class="en">Full refund if we don't start within 7 days.</span></li>
+  </ul>
+</div></section>
+
+<section><div class="wrap two">
+  <div>
+    <h2><span class="my">ဘယ်သူက ဆုံးဖြတ်တာလဲ</span><span class="en">Who decides?</span></h2>
+    <p class="lead"><span class="my">ဘယ်သူ့ကို ခန့်မလဲဆိုတာ အလုပ်ရှင်က ဆုံးဖြတ်တာပါ။ ဗီဇာနဲ့ ခရီးစဉ် မစီစဉ်ပေးပါ။</span><span class="en">The employer decides who to hire. We don't arrange visas or travel.</span></p>
+  </div>
+  <div>
+    <h2><span class="my">အလုပ်လိမ်တွေကို သတိထားပါ</span><span class="en">Spot a job scam</span></h2>
+    <ul class="plain">
+      <li><span class="my">အလုပ်ရမယ်လို့ အာမခံပြီး ငွေတောင်းတယ်</span><span class="en">They guarantee a job, then ask for money</span></li>
+      <li><span class="my">Passport မူရင်းကို သိမ်းထားချင်တယ်</span><span class="en">They want to keep your original passport</span></li>
+      <li><span class="my">ကုမ္ပဏီနာမည်နဲ့ စာချုပ် မပြဘူး</span><span class="en">They won't show a company name or contract</span></li>
+      <li><span class="my">ဒီနေ့ပဲ ငွေလွှဲဖို့ အတင်းပြောတယ်</span><span class="en">They push you to pay today</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="owner" hidden style="padding-top:0"><div class="wrap"><div class="card owner">
+  <img id="ownerPhoto" alt="" hidden>
+  <div>
+    <h2 id="ownerName"></h2>
+    <p class="lead"><span class="my">Video call မှာ သင်နဲ့ စကားပြောမယ့်သူပါ။</span><span class="en">The person you'll talk to on the video call.</span></p>
+  </div>
+</div></div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap">
+  <h2><span class="my">မေးလေ့ရှိတဲ့ မေးခွန်းများ</span><span class="en">Common questions</span></h2>
+  <div class="faq">
+    <details><summary><span class="my">ဒါ လိမ်တာလား။</span><span class="en">Is this a scam?</span></summary>
+      <p><span class="my">မေးသင့်တဲ့ မေးခွန်းပါ။ Video call မှာ မျက်နှာချင်းဆိုင် စကားပြောပါ၊ စာချုပ်ကို ဖတ်ပါ၊ ချက်ချင်း ငွေမပေးပါနဲ့။</span><span class="en">You're right to ask. Talk to us face to face on video, read the agreement, and don't pay on the spot.</span></p></details>
+    <details><summary><span class="my">ငွေ ဘယ်လို ပေးရမလဲ။</span><span class="en">How do I pay?</span></summary>
+      <p><span class="my">စာချုပ်ဖတ်ပြီး သဘောတူမှ KBZPay သို့မဟုတ် ဘဏ်ကနေ လွှဲပါ။ ပြေစာ ရပါမယ်။</span><span class="en">After you read and agree to the agreement, by KBZPay or bank transfer. You get a receipt.</span></p></details>
+    <details><summary><span class="my">၃ လအတွင်း အလုပ်မရရင် ဘာဖြစ်မလဲ။</span><span class="en">What if I’m not hired in 3 months?</span></summary>
+      <p><span class="my">၃ လပြည့်ရင် ဝန်ဆောင်မှု ပြီးပါပြီ။ စပြီးသား ဝန်ဆောင်ခကို ပြန်မအမ်းပါ။ ဒါကြောင့် ငွေမပေးခင် video call မှာ အားလုံး မေးပါ။</span><span class="en">The service ends after 3 months. The fee isn’t refunded once we’ve started, so please ask everything on the video call before you pay.</span></p></details>
+    <details><summary><span class="my">English မကောင်းရင် ရလား။</span><span class="en">What if my English isn't good?</span></summary>
+      <p><span class="my">အလုပ်ပေါ် မူတည်ပါတယ်။ Video call မှာ သင့်အဆင့်နဲ့ ဘယ်အလုပ်တွေ ဖြစ်နိုင်လဲ ပြောပြပါမယ်။</span><span class="en">It depends on the job. On the call we'll tell you which jobs are realistic at your level.</span></p></details>
+    <details><summary><span class="my">ကိုယ့် CV ကို ဘယ်လို သိမ်းထားလဲ။</span><span class="en">What happens to my CV?</span></summary>
+      <p><span class="my">အလုပ်လျှောက်ဖို့အတွက်ပဲ သုံးပါတယ်။ လျှောက်လွှာ ပြင်ဆင်ရာမှာ AI tool တွေ သုံးနိုင်ပါတယ်။ ဖျက်ပေးဖို့ အချိန်မရွေး တောင်းဆိုနိုင်ပါတယ်။</span><span class="en">We use it only to help you apply, and may use AI tools to prepare your applications. You can ask us to delete it at any time.</span></p></details>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2><span class="my">Facebook မှာ “JOB” လို့ ပို့လိုက်ပါ</span><span class="en">Message “JOB” to Employise on Facebook</span></h2>
+  <p class="lead"><span class="my">လုပ်ချင်တဲ့ အလုပ်၊ နိုင်ငံနဲ့ အတွေ့အကြုံကို ရေးပေးပါ။ Video call အချိန် ချိန်းပေးပါမယ်။</span><span class="en">Tell us the job, the country and your experience. We'll set a time for the video call.</span></p>
+  <div class="card copy">
+    <p class="tag"><span class="my">ဒီစာကို copy ကူးပြီး ဖြည့်ပါ</span><span class="en">Copy this and fill it in</span></p>
+    <pre id="firstMsg"><span class="my">JOB
+အလုပ်: 
+နိုင်ငံ: 
+အတွေ့အကြုံ:</span><span class="en">JOB
+Job: 
+Country: 
+Experience:</span></pre>
+    <button type="button" id="copyBtn"><span class="my">Copy ကူးရန်</span><span class="en">Copy message</span></button>
+  </div>
+  <a class="btn" id="msgBtn" hidden><span class="my">Messenger မှာ စာပို့ရန်</span><span class="en">Open Messenger</span></a>
+  <a class="btn line" id="pageBtn"><span class="my">Facebook page ကြည့်ရန်</span><span class="en">See our Facebook page</span></a>
+</div></section>
+</main>
+
+<div class="bottom" id="bottom"><a class="btn" data-msg href="#contact"><span class="my">Messenger မှာ စာပို့ရန်</span><span class="en">Message us on Messenger</span></a></div>
+
+<footer><div class="wrap">© 2026 Employise</div></footer>
+
+<script>
+const root = document.documentElement;
+function setLang(l){
+  root.lang = l;
+  document.title = l === "my" ? "Employise | အလုပ်လျှောက်ရာမှာ ကူညီပေးမယ်" : "Employise | Help with job applications";
+  document.querySelectorAll("[data-set]").forEach(b => b.setAttribute("aria-pressed", b.dataset.set === l));
+  try { localStorage.setItem("lang", l); } catch (e) {}
+}
+document.querySelectorAll("[data-set]").forEach(b => b.onclick = () => setLang(b.dataset.set));
+let saved; try { saved = localStorage.getItem("lang"); } catch (e) {}
+if (saved === "en") setLang("en");
+
+/* copy the first message */
+document.getElementById("copyBtn").onclick = async e => {
+  const my = root.lang === "my", label = e.currentTarget.querySelector(my ? ".my" : ".en"),
+        text = document.querySelector("#firstMsg ." + (my ? "my" : "en")), old = my ? "Copy ကူးရန်" : "Copy message";
+  try { await navigator.clipboard.writeText(text.textContent); label.textContent = my ? "Copy ကူးပြီး ✓" : "Copied ✓"; }
+  catch (err) { getSelection().selectAllChildren(text); label.textContent = my ? "စာကို ဖိပြီး copy ကူးပါ" : "Press and hold the text to copy"; }
+  setTimeout(() => label.textContent = old, 3000);
+};
+/* phone message bar: hidden while the top or contact section already shows a button */
+(() => {
+  const inView = new Set(), bar = document.getElementById("bottom");
+  const io = new IntersectionObserver(es => {
+    es.forEach(e => e.isIntersecting ? inView.add(e.target) : inView.delete(e.target));
+    bar.classList.toggle("show", !inView.size);
+  });
+  [document.querySelector(".hero .btn"), document.querySelector(".price .btn"), document.getElementById("contact")].forEach(e => io.observe(e));
+})();
+
+/* animated process demo */
+(() => {
+  const how = document.getElementById("how"), lis = [...how.querySelectorAll(".steps li")],
+        scenes = [...how.querySelectorAll(".scene")], btn = document.getElementById("demoToggle");
+  let cur = 0, timer, seen = false, playing = !matchMedia("(prefers-reduced-motion:reduce)").matches;
+  function show(n){
+    cur = n;
+    [lis, scenes].forEach(g => g.forEach(e => e.classList.remove("on")));
+    document.getElementById("mailBody").classList.remove("now");
+    void how.offsetWidth; // restart the animations
+    document.getElementById("demoCap").innerHTML = (n + 1) + ". " + lis[n].querySelector("button").innerHTML;
+    lis[n].classList.add("on"); scenes[n].classList.add("on");
+    clearTimeout(timer);
+    if (playing && seen) timer = setTimeout(() => show((n + 1) % scenes.length), 9500);
+  }
+  function setPlaying(v){
+    playing = v; how.classList.toggle("paused", !v);
+    btn.querySelector(".my").textContent = v ? "ရပ်ရန်" : "ဆက်ကြည့်ရန်";
+    btn.querySelector(".en").textContent = v ? "Pause" : "Play";
+  }
+  btn.onclick = () => { setPlaying(!playing); show(cur); };
+  lis.forEach((li, n) => li.querySelector("button").onclick = () => {
+    setPlaying(false); show(n);
+    if (innerWidth <= 800) how.querySelector(".demo").scrollIntoView();
+  });
+  how.querySelectorAll("[data-next]").forEach(b => b.onclick = () => show((cur + 1) % scenes.length));
+  const mail = document.getElementById("mailBody");
+  document.getElementById("openMail").onclick = () => mail.classList.add("now");
+  setPlaying(playing); show(0);
+  new IntersectionObserver(([e]) => {
+    if (e.isIntersecting === seen) return;
+    seen = e.isIntersecting; seen ? show(cur) : clearTimeout(timer);
+  }, {threshold: .3}).observe(how.querySelector(".stage"));
+})();
+
+document.querySelectorAll("[data-fee]").forEach(e => e.hidden = !SITE.showSuccessFee);
+document.getElementById("pageBtn").href = SITE.pageLink;
+if (SITE.messageLink) {
+  document.querySelectorAll("[data-msg]").forEach(a => a.href = SITE.messageLink);
+  const b = document.getElementById("msgBtn"); b.href = SITE.messageLink; b.hidden = false;
+}
+if (SITE.ownerName) {
+  document.getElementById("owner").hidden = false;
+  document.getElementById("ownerName").textContent = SITE.ownerName;
+  if (SITE.ownerPhoto) { const p = document.getElementById("ownerPhoto"); p.src = SITE.ownerPhoto; p.alt = SITE.ownerName; p.hidden = false; const c = document.createElement("img"); c.src = SITE.ownerPhoto; c.alt = ""; document.getElementById("callFace").replaceChildren(c); }
+}
+</script>
+</body>
+</html>
